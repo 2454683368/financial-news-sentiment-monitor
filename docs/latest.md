@@ -1,11 +1,11 @@
-# Daily Financial Sentiment Report - 2026-11-28
+# Daily Financial Sentiment Report - 2026-11-29
 
 ## 1. Daily Sentiment Snapshot
-- Total cleaned news items: 76
-- Dropped noisy items: 4
-- Daily sentiment index: 0.0286
+- Total cleaned news items: 80
+- Dropped noisy items: 0
+- Daily sentiment index: 0.0297
 - Daily tone: 中性偏平衡
-- Label counts: {'positive': 42, 'negative': 22, 'neutral': 12}
+- Label counts: {'negative': 29, 'neutral': 9, 'positive': 42}
 - HS300 daily return: 4.17%
 - SH Index daily return: 3.73%
 
@@ -13,40 +13,39 @@
 - 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 4.17% / 3.73%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
 
 ## 3. Topic Distribution
-- 资本市场: 31
-- 其他: 23
-- 国际局势: 14
-- 科技AI: 11
-- 金融监管: 8
-- 能源黄金: 6
+- 其他: 39
+- 资本市场: 14
+- 科技AI: 12
+- 国际局势: 12
+- 金融监管: 4
+- 能源黄金: 3
 
 ## 4. Keyword Signals
-- AI: 9
-- 中东冲突: 3
-- 油价: 2
-- 银行监管: 2
+- AI: 10
+- 中东冲突: 6
+- A股: 2
 - 黄金: 2
-- 港股: 1
+- 银行监管: 1
 - 货币政策: 1
 
 ## 5. Positive Headline Examples
-- 合力稳市！“国家队”护盘过程中各类机构均为净买入，股票型ETF十月以来净申购近8000亿
-- 展望2027年中国股市 外资机构关注盈利改善与估值修复机会
-- 分红回购、“国家队”稳市……国常会对资本市场最新定调释放哪些信号？专家详解
-- 11月28日热门中概股大多上涨 纳斯达克中国金龙指数收涨2.96% 日月光半导体涨6.27% BOSS直聘涨6.28%
-- 稳市机制守住底线 改革攻坚打开空间 资本市场稳健发展韧性强信心足
+- 国常会定调后，资本市场持续回暖有望获支撑
+- 多平台已下架“纸质短剧”，法律人士：仍处于监管灰色地带
+- 智联招聘集团CEO康雁：当企业都用AI时，组织与人的进化才是核心竞争力
+- A股忽悠式增持再现！证监局出手，要求完成增持
+- 美国AI数据中心建设热潮 加剧全美建筑劳动力紧张局面
 
 ## 6. Negative Headline Examples
-- 欧元区通胀率预计出现五个月来首度放缓 但料无碍欧洲央行加息
-- 欧洲央行管委Dolenc：今年以来的两次加息仍不足以让通胀回到2%目标
-- 大宗商品综述：油价震荡 中东袭击事件增多 铜和金均随科技股升
-- 11月28日外盘头条： 特朗普希望普京参加G20 OpenAI反诉苹果窃取商业机密 欧洲央行管委Dolenc暗示仍需加息
-- 11月28日美股成交额前20：Anthropic收涨10.98% 创下11月19日开始交易以来的最高收盘价
+- 美国就业报告公布前，市场对美联储加息的预期依然高涨
+- 泰国因市场波动收紧卖空规则，为期一个月
+- 603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘
+- 美伊冲突，大消息！伊朗最高领袖下达指示
+- 央行：预计逾期罚息利率总体下行
 
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 55
+- History length: 56
 
 ## 8. Visual Assets
 - label_distribution.png
@@ -55,6 +54,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、国际局势，关键词主要围绕AI、中东冲突展开。沪深300/上证分别变动 4.17% / 3.73% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
-- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Global Geopolitics and keywords led by AI, Middle East Conflict. HS300 / SH Index moved 4.17% / 3.73%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
+- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、科技AI，关键词主要围绕AI、中东冲突展开。沪深300/上证分别变动 4.17% / 3.73% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
+- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Tech & AI and keywords led by AI, Middle East Conflict. HS300 / SH Index moved 4.17% / 3.73%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
 - Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 4.17% / 3.73%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
