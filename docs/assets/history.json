@@ -558,6 +558,16 @@
   },
   {
     "date": "2026-11-29",
+    "sentiment_index": 0.0297,
+    "positive": 42,
+    "neutral": 9,
+    "negative": 29,
+    "news_count": 80,
+    "hs300_return": 4.17,
+    "sh_index_return": 3.73
+  },
+  {
+    "date": "2026-11-30",
     "sentiment_index": 0.0782,
     "positive": 47,
     "neutral": 17,
