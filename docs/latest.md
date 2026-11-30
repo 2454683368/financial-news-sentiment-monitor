@@ -3,44 +3,43 @@
 ## 1. Daily Sentiment Snapshot
 - Total cleaned news items: 80
 - Dropped noisy items: 0
-- Daily sentiment index: 0.0782
+- Daily sentiment index: 0.0377
 - Daily tone: 中性偏平衡
-- Label counts: {'neutral': 17, 'positive': 47, 'negative': 16}
-- HS300 daily return: 4.17%
-- SH Index daily return: 3.73%
+- Label counts: {'negative': 21, 'neutral': 28, 'positive': 31}
+- HS300 daily return: 1.26%
+- SH Index daily return: 1.89%
 
 ## 2. Sentiment-Market Linkage
-- 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 4.17% / 3.73%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 1.26% / 1.89%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
 
 ## 3. Topic Distribution
-- 资本市场: 33
-- 其他: 28
-- 国际局势: 10
-- 金融监管: 7
-- 科技AI: 5
-- 能源黄金: 4
+- 其他: 35
+- 资本市场: 31
+- 科技AI: 8
+- 金融监管: 5
+- 能源黄金: 2
+- 国际局势: 2
 
 ## 4. Keyword Signals
-- A股: 9
-- 中东冲突: 4
-- AI: 3
-- 油价: 2
-- 黄金: 1
-- 港股: 1
+- AI: 6
+- 银行监管: 3
+- A股: 3
+- 港股: 2
+- 油价: 1
 
 ## 5. Positive Headline Examples
-- 创新与资本“双轮驱动”构筑专网通信价值增长闭环
-- Mercor计划布局亚洲市场，应对AI训练数据需求增长
-- 天立国际控股公布年度业绩 实现收益约38.36亿元同比增长6.9%
-- 操盘必读：影响股市利好或利空消息_2026年11月30日_财经新闻
-- 分红回购掀热潮 A股市场正从“重融资”转向“重回报”
+- 年内港股IPO募资总额突破4000亿港元 127家公司完成IPO
+- 年内港股IPO募资总额已突破4000亿港元
+- 美联储拟敲定巴塞尔III终局方案 华尔街资本监管迎来转折
+- 联想控股附属拟向联泓新科出售国科(山东)新材料60%股权
+- 沿海家园中期股东应占亏损2554.7万港元 同比由盈转亏
 
 ## 6. Negative Headline Examples
-- 酷芯于11月30日至12月3日招股 拟全球发售343.19万股H股
-- “欧佩克+”主要产油国呼吁确保能源供应安全
-- 市场暖意骤增！这些深度破发的港股 能抄底吗？
-- 百胜中国于11月27日斥资约1418.24万港元回购3.49万股
-- SpaceX和特斯拉接近合并 目前重点敲定换股比例
+- SpaceX据悉计划使用布鲁姆能源的燃料电池系统为德克萨斯州AI数据中心供电
+- 12月1日沪深两市5股停牌一览
+- 特斯拉Cybertruck成为美国销售最快二手皮卡，因高油价迫使消费者抢购二手电动车
+- 华润饮料于11月30日斥资163.18万港元回购22.06万股
+- 券商12月“金股”密集出炉 三大方向投资机遇获重视(名单)
 
 ## 7. Market Data
 - HS300 latest rows: 10
@@ -54,6 +53,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、国际局势，关键词主要围绕A股、中东冲突展开。沪深300/上证分别变动 4.17% / 3.73% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
-- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Global Geopolitics and keywords led by A Shares, Middle East Conflict. HS300 / SH Index moved 4.17% / 3.73%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
-- Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 4.17% / 3.73%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、科技AI，关键词主要围绕AI、银行监管展开。沪深300/上证分别变动 1.26% / 1.89% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
+- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Tech & AI and keywords led by AI, Bank Regulation. HS300 / SH Index moved 1.26% / 1.89%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
+- Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 1.26% / 1.89%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
