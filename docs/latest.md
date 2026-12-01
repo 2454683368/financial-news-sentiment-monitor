@@ -1,11 +1,11 @@
-# Daily Financial Sentiment Report - 2026-11-30
+# Daily Financial Sentiment Report - 2026-12-01
 
 ## 1. Daily Sentiment Snapshot
 - Total cleaned news items: 80
 - Dropped noisy items: 0
-- Daily sentiment index: 0.0377
+- Daily sentiment index: 0.0429
 - Daily tone: 中性偏平衡
-- Label counts: {'negative': 21, 'neutral': 28, 'positive': 31}
+- Label counts: {'positive': 32, 'negative': 20, 'neutral': 28}
 - HS300 daily return: 1.26%
 - SH Index daily return: 1.89%
 
@@ -15,14 +15,14 @@
 ## 3. Topic Distribution
 - 其他: 35
 - 资本市场: 31
-- 科技AI: 8
-- 金融监管: 5
+- 科技AI: 7
+- 金融监管: 6
 - 能源黄金: 2
 - 国际局势: 2
 
 ## 4. Keyword Signals
-- AI: 6
-- 银行监管: 3
+- AI: 5
+- 银行监管: 4
 - A股: 3
 - 港股: 2
 - 油价: 1
@@ -30,9 +30,9 @@
 ## 5. Positive Headline Examples
 - 年内港股IPO募资总额突破4000亿港元 127家公司完成IPO
 - 年内港股IPO募资总额已突破4000亿港元
+- 澳大利亚股市连续第四日上涨 银行股走高
 - 美联储拟敲定巴塞尔III终局方案 华尔街资本监管迎来转折
 - 联想控股附属拟向联泓新科出售国科(山东)新材料60%股权
-- 沿海家园中期股东应占亏损2554.7万港元 同比由盈转亏
 
 ## 6. Negative Headline Examples
 - SpaceX据悉计划使用布鲁姆能源的燃料电池系统为德克萨斯州AI数据中心供电
@@ -44,7 +44,7 @@
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 57
+- History length: 58
 
 ## 8. Visual Assets
 - label_distribution.png
