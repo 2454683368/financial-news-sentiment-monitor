@@ -608,12 +608,12 @@
   },
   {
     "date": "2026-12-04",
-    "sentiment_index": 0.111,
-    "positive": 44,
-    "neutral": 22,
-    "negative": 14,
+    "sentiment_index": -0.032,
+    "positive": 34,
+    "neutral": 12,
+    "negative": 34,
     "news_count": 80,
-    "hs300_return": -0.4,
-    "sh_index_return": -0.1
+    "hs300_return": -1.33,
+    "sh_index_return": -1.24
   }
 ]
