@@ -1,11 +1,11 @@
-# Daily Financial Sentiment Report - 2026-12-05
+# Daily Financial Sentiment Report - 2026-12-06
 
 ## 1. Daily Sentiment Snapshot
-- Total cleaned news items: 80
-- Dropped noisy items: 0
-- Daily sentiment index: -0.032
+- Total cleaned news items: 79
+- Dropped noisy items: 1
+- Daily sentiment index: -0.0352
 - Daily tone: 中性偏平衡
-- Label counts: {'positive': 34, 'neutral': 12, 'negative': 34}
+- Label counts: {'positive': 28, 'negative': 39, 'neutral': 12}
 - HS300 daily return: -1.33%
 - SH Index daily return: -1.24%
 
@@ -13,40 +13,36 @@
 - 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 -1.33% / -1.24%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
 
 ## 3. Topic Distribution
-- 科技AI: 24
-- 资本市场: 24
-- 国际局势: 19
-- 其他: 17
-- 宏观政策: 8
-- 能源黄金: 5
+- 其他: 48
+- 科技AI: 12
+- 国际局势: 10
+- 资本市场: 6
+- 宏观政策: 5
+- 金融监管: 4
 
 ## 4. Keyword Signals
-- AI: 24
+- AI: 9
 - 中东冲突: 4
-- 油价: 4
-- A股: 4
 - 黄金: 2
-- 银行监管: 2
-- 货币政策: 1
 
 ## 5. Positive Headline Examples
-- Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境
-- 富时100指数创新高 表现突出的英国防御型市场成避风港
-- “蒸馏会带来长期问题”，朱文佳分享字节AI探索与思考
-- 康涅狄格州总检察长要求耶鲁大学披露与预测市场的关联
-- A股筑底基本完成 2027年投资机会趋向均衡多元
+- 经济日报：金融支持重点领域稳固有力
+- 中信建投：AI助力量子计算加速落地，2027年迎来量子计算投资的黄金时点
+- 蔡昉：AI时代需重构人力资本模式 寻找人机互补比较优势
+- 王庆：AI投资主题没有结束，一定要早布局
+- AI正在改变劳动力市场 即使它并未消灭工作岗位
 
 ## 6. Negative Headline Examples
-- 美国股市早盘扩大跌幅 英伟达下跌9%
-- 纳指跌超530点，英伟达大跌7%，ARM重挫10%，AI巨头跳水6%，美股芯片股全线下挫，国际油价跌超2%
-- 12月5日隔夜要闻：美股三大指数收跌 英伟达重挫8% 油价续挫 铜价回落 比特币大跌
-- 美国股市：标普500指数下跌 科技股担忧及非农就业数据疲软拖累市场
-- 经济学家料美联储4个月内至少加息两次 无人预测下周上调50个基点
+- 卡塔尔能源部长：霍尔木兹海峡中断已使卡塔尔损失“数十亿又数十亿美元”
+- 波兰央行，将爆买黄金
+- 菲律宾央行称12月仍有可能加息
+- 美联储加息路径突变：12月加息25个基点的概率高达96.9%，显著下调对2027年继续加息的押注
+- Arini对冲基金11月继续下跌，今年累计跌幅扩大至35%
 
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 62
+- History length: 63
 
 ## 8. Visual Assets
 - label_distribution.png
@@ -55,6 +51,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 今日日内信息面整体偏均衡，市场关注点集中在科技AI、资本市场，关键词主要围绕AI、中东冲突展开。沪深300/上证分别变动 -1.33% / -1.24% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
-- EN: Today's information flow is broadly balanced, with attention centered on Tech & AI, Capital Markets and keywords led by AI, Middle East Conflict. HS300 / SH Index moved -1.33% / -1.24%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
+- CN: 今日日内信息面整体偏均衡，市场关注点集中在科技AI、国际局势，关键词主要围绕AI、中东冲突展开。沪深300/上证分别变动 -1.33% / -1.24% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
+- EN: Today's information flow is broadly balanced, with attention centered on Tech & AI, Global Geopolitics and keywords led by AI, Middle East Conflict. HS300 / SH Index moved -1.33% / -1.24%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
 - Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 -1.33% / -1.24%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
