@@ -2,11 +2,11 @@
 
 Latest report: [Daily Report 2026-12-07](./latest.md)
 
-- Latest sentiment tone: 偏乐观
-- Cleaned news count: 79
-- Dropped noisy items: 1
-- HS300 daily return: -1.33%
-- SH Index daily return: -1.24%
+- Latest sentiment tone: 中性偏平衡
+- Cleaned news count: 80
+- Dropped noisy items: 0
+- HS300 daily return: -0.29%
+- SH Index daily return: -0.5%
 - History length: 64
 - Visual assets: label distribution / topic distribution / sentiment history / sentiment vs HS300 history
 
