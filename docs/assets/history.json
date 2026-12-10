@@ -668,12 +668,12 @@
   },
   {
     "date": "2026-12-10",
-    "sentiment_index": -0.0479,
-    "positive": 33,
-    "neutral": 8,
-    "negative": 38,
+    "sentiment_index": 0.023,
+    "positive": 41,
+    "neutral": 11,
+    "negative": 27,
     "news_count": 79,
-    "hs300_return": -0.45,
-    "sh_index_return": -0.12
+    "hs300_return": 0.53,
+    "sh_index_return": 0.49
   }
 ]
