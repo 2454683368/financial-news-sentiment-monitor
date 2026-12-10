@@ -1,4 +1,4 @@
-# Daily Financial Sentiment Report - 2026-12-09
+# Daily Financial Sentiment Report - 2026-12-10
 
 ## 1. Daily Sentiment Snapshot
 - Total cleaned news items: 79
@@ -45,7 +45,7 @@
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 66
+- History length: 67
 
 ## 8. Visual Assets
 - label_distribution.png
