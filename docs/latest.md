@@ -1,52 +1,51 @@
-# Daily Financial Sentiment Report - 2026-12-11
+# Daily Financial Sentiment Report - 2026-12-12
 
 ## 1. Daily Sentiment Snapshot
 - Total cleaned news items: 79
 - Dropped noisy items: 1
-- Daily sentiment index: 0.023
+- Daily sentiment index: -0.0012
 - Daily tone: 中性偏平衡
-- Label counts: {'negative': 27, 'positive': 41, 'neutral': 11}
-- HS300 daily return: 0.53%
-- SH Index daily return: 0.49%
+- Label counts: {'positive': 43, 'negative': 28, 'neutral': 8}
+- HS300 daily return: -0.68%
+- SH Index daily return: -0.65%
 
 ## 2. Sentiment-Market Linkage
-- 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 0.53% / 0.49%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 -0.68% / -0.65%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
 
 ## 3. Topic Distribution
-- 其他: 25
-- 资本市场: 23
-- 宏观政策: 17
-- 国际局势: 15
-- 科技AI: 14
-- 金融监管: 9
+- 其他: 30
+- 资本市场: 22
+- 国际局势: 17
+- 科技AI: 15
+- 金融监管: 10
+- 宏观政策: 9
 
 ## 4. Keyword Signals
 - AI: 13
-- 黄金: 5
-- 油价: 4
-- A股: 3
-- 货币政策: 3
-- 银行监管: 2
-- 中东冲突: 1
+- 油价: 6
+- 银行监管: 5
+- 黄金: 2
+- 货币政策: 1
+- 港股: 1
 
 ## 5. Positive Headline Examples
-- 君正股份获戴思元增持8.61万股 每股作价约81.79港元
-- 都市丽人获执行董事吴小丽四日增持101.7万股 耗资约25.34万港元
-- 新城悦服务获董事长戚小明两日增持20万股 总金额为34.57万港元
-- 先导智能获无锡先导智能装备股份增持15.31万股 每股作价约18.23港元
-- 兑吧获非执行董事杨佳青增持2万股 每股作价0.65港元
+- 富国银行首次覆盖特斯拉：人形机器人业务的增长潜力已反映在股价中
+- 北交所年内73只新股上市 合计募资249.13亿元创新高
+- 国常会：靠前发力保持明年经济平稳运行 聚焦完善要素市场化配置体制机制 进一步深化拓展改革试点
+- 央行：坚定维护金融市场稳定运行 支持中央汇金公司发挥“类平准基金”功能
+- 完善稳市机制 筑牢资本市场平稳健康发展根基
 
 ## 6. Negative Headline Examples
-- 秘鲁央行意外维持利率不变 押注通胀飙升只是暂时现象
-- 现货黄金深夜跳水跌破3700美元，白银暴跌超8%，布油跌破90美元，比特币跌超5%，美伊冲突传来新消息
-- 华尔街担忧美联储加息过猛：美股全线大跌，黄金白银同步跳水！
-- 美股全线大跌，特朗普：美联储搞的！英伟达逼近年内低点，存储股重挫，闪迪大跌超8%，黄金白银跳水
-- 大宗商品综述：油价震荡 铜价下跌 金价重挫
+- 美国股市：科技股上涨带动大盘反弹 油价大跌缓解通胀担忧
+- 美联储古尔斯比警告美国通胀正从供应冲击转向需求过热，若物价压力持续或需加快加息
+- 欧洲股市连续第二日走低 油价下跌拖累能源股重挫
+- 欧洲债市：各期限国债普涨 市场削减对央行加息押注
+- 美国地区银行股指数跌入熊市 受网络安全风险和利率忧虑影响
 
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 68
+- History length: 69
 
 ## 8. Visual Assets
 - label_distribution.png
@@ -55,6 +54,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、宏观政策，关键词主要围绕AI、黄金展开。沪深300/上证分别变动 0.53% / 0.49% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
-- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Macro Policy and keywords led by AI, Gold. HS300 / SH Index moved 0.53% / 0.49%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
-- Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 0.53% / 0.49%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、国际局势，关键词主要围绕AI、油价展开。沪深300/上证分别变动 -0.68% / -0.65% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
+- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Global Geopolitics and keywords led by AI, Oil. HS300 / SH Index moved -0.68% / -0.65%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
+- Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 -0.68% / -0.65%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
