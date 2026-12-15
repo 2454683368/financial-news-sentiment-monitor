@@ -91,18 +91,98 @@ def count(value):
     return str(value) if value is not None else "未归档"
 
 
-def market_line(name, record):
-    day, prev, ret = record
-    if day is None:
-        return f"{name}：无可用收盘数据"
-    if ret is None:
-        return f"{name}：{day} 有收盘记录，但前一交易日缺失，无法计算涨跌"
-    return f"{name} <strong>{ret:+.2f}%</strong>（{day} 对比 {prev} 收盘）"
-
-
 def chart(name, title):
     path = f"./assets/{name}.png"
     return f'<figure><a href="{path}"><img src="{path}" alt="{title}" loading="lazy"></a><figcaption>{title}</figcaption></figure>'
+
+
+
+def trend_points(history, limit=14):
+    points = []
+    for key, row in history.items():
+        try:
+            when = date.fromisoformat(key)
+            value = row["sentiment_index"]
+        except (TypeError, KeyError, ValueError):
+            continue
+        if type(value) in (int, float) and isfinite(value):
+            points.append((when, float(value), bool(row.get("backfill_source"))))
+    return sorted(points)[-limit:]
+
+
+def sparkline(history):
+    points = trend_points(history)
+    if not points:
+        return '<p class="terminal-empty">暂无可用历史读数</p>'
+    lo, hi = min(-.10, *(v for _, v, _ in points)), max(.10, *(v for _, v, _ in points))
+    pad = (hi - lo) * .08
+    lo, hi = lo - pad, hi + pad
+    start, end = points[0][0], points[-1][0]
+
+    def x(day):
+        return 212 if start == end else 14 + (day - start).days / (end - start).days * 396
+
+    def y(score):
+        return 104 - (score-lo) / (hi-lo) * 91
+
+    coords = [(x(d), y(v), d, v, backfill) for d, v, backfill in points]
+    segments = []
+    for point in coords:
+        # A visible break avoids filling in missing calendar dates.
+        if not segments or (point[2] - segments[-1][-1][2]).days > 1:
+            segments.append([])
+        segments[-1].append(point)
+    grid = []
+    for score, color, dash in ((.08,"#709379","3 4"),(0,"#a1bfaa","none"),(-.08,"#709379","3 4")):
+        grid.append(f'<path d="M14 {y(score):.1f}H410" stroke="{color}" stroke-dasharray="{dash}" fill="none"/>')
+    bands = f'<rect x="14" y="{y(.08):.1f}" width="396" height="{y(-.08)-y(.08):.1f}" rx="3" fill="#426b54" opacity=".42"/>'
+    strokes = "".join(
+        '<polyline points="'+" ".join(f"{px:.1f},{py:.1f}" for px,py,*_ in seg)+'" fill="none" stroke="#daf88c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+        for seg in segments if len(seg) > 1
+    )
+    dots = "".join(
+        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{4 if i == len(coords)-1 else 2.4}" fill="{"#183b2e" if backfill else "#e3ffae"}" stroke="#d8f683" stroke-width="1.3">'
+        f'<title>{when.isoformat()}：{value:+.4f}{"（回填）" if backfill else ""}</title></circle>'
+        for i,(px,py,when,value,backfill) in enumerate(coords)
+    )
+    dates = start.isoformat() if start == end else f"{start.isoformat()} 至 {end.isoformat()}"
+    summary = f'<svg viewBox="0 0 424 116" role="img" aria-labelledby="trend-title trend-desc"><title id="trend-title">最近 {len(coords)} 个有效快照的情绪趋势</title><desc id="trend-desc">{dates}。最新分数 {coords[-1][3]:+.4f}。按日历日期定位，缺日断线，浅色带标记正负 0.08，空心为回填。</desc>{bands}{"".join(grid)}{strokes}{dots}</svg>'
+    return summary+f'<div class="trend-caption"><span>{dates}</span><span>{len(coords)} 个快照 · 中性带 ±0.08</span></div>'
+
+
+def funnel_chart(s):
+    values = [("入档标题", s["n_raw"]), ("清洗保留", s["n_clean"]), ("完成打分", s["n_scored"])]
+    denominator = max((n for _,n in values if n is not None), default=0)
+    rows = []
+    for label, value in values:
+        width = f"{100 * value / denominator:.4f}%" if denominator and value is not None else "0%"
+        rows.append(f'<li><span>{label}</span><span class="track" aria-hidden="true"><i style="width:{width}"></i></span><b>{count(value)}</b></li>')
+    kept = f"保留率 {100 * s['n_clean'] / s['n_raw']:.1f}% · " if s["n_raw"] and s["n_raw"] >= s["n_clean"] else ""
+    return '<ol class="funnel">'+"".join(rows)+f'</ol><p class="mini-note">{kept}规则过滤 {count(s["drops"])} 条。保留率不是分类准确率。</p>'
+
+
+def label_chart(labels):
+    labels = [(key, cls, LABEL[key], labels[key]) for key,cls in (("positive","pos"),("neutral","neu"),("negative","neg"))]
+    n = sum(v for _,_,_,v in labels)
+    if not n:
+        return '<p class="mini-note">该快照无有效情绪标签。</p>'
+    bar = "".join(f'<i class="{cls}" style="width:{100 * v / n:.6f}%"></i>' for _,cls,_,v in labels)
+    legend = "".join(f'<li><span class="{cls}" aria-hidden="true"></span>{title}<b>{v} <small>· {100 * v / n:.1f}%</small></b></li>' for _,cls,title,v in labels)
+    return f'<div class="distribution" aria-hidden="true">{bar}</div><ul class="legend">{legend}</ul><p class="mini-note">以 {n} 条有标签的标题为分母。标题数量分布和日均分是不同指标。</p>'
+
+def market_tiles(markets):
+    cards = []
+    for name, (session, previous, value) in zip(("沪深 300", "上证指数"), markets):
+        if value is None:
+            amount = "无可比收益"
+            dates = f"{session} · 缺前收盘" if session else "未取得收盘数据"
+            css = ""
+        else:
+            amount = f"{value:+.2f}%"
+            dates = f"{session} 对比 {previous}"
+            css = "up" if value > 0 else "down" if value < 0 else ""
+        cards.append(f'<div class="market-tile"><span>{name}</span><b class="{css}">{amount}</b><small>{dates}</small></div>')
+    return '<div class="market-tiles">'+"".join(cards)+'</div>'
 
 
 def render(root, snapshot):
@@ -137,7 +217,7 @@ def render(root, snapshot):
                    ("sentiment_history","历史新闻情绪"),("sentiment_vs_hs300_history","历史情绪与沪深 300 并列展示")]
     charts = "".join(chart(n,t) for n,t in image_files if (root / "docs/assets" / (n + ".png")).is_file())
     dated_charts = s["latest_history"] == day
-    charts_block = ("<div class=\"figures\">"+charts+"</div>") if charts and dated_charts else ""
+    charts_block = ('<details><summary>展开原始图表</summary><div class="figures">'+charts+'</div></details>') if charts and dated_charts else ""
     chart_text = "主题图按首个命中的类别计数，不含未命中；日报的主题表允许多标签。历史平滑线用近三个快照，不是三个自然日。" if charts_block else "本次离线重放不展示无法与该快照对应的图表。"
     history_dates = f"{min(history)} 至 {max(history)}" if history else "无可用日期"
     marked = sum(bool(h.get("backfill_source")) for h in history.values())
@@ -149,7 +229,7 @@ def render(root, snapshot):
         ("score","情绪打分","模型分先减 0.5，再与规则分融合：<code>0.4 × (SnowNLP − 0.5) + 0.6 × (规则分 ÷ 3)</code>。标题混合分大于 +0.08 为正面，小于 −0.08 为负面，其余为中性。",
          f"<strong>日均 {score_text}</strong> · 正 {labels['positive']} / 中 {labels['neutral']} / 负 {labels['negative']} · 共 {s['n_scored']} 条。",[(scored_path,"逐条打分")],"sentiment_analysis.py",example_block),
         ("market","行情对照","用 AkShare 取得沪深 300 和上证指数收盘价。最近两个可用交易日的收盘价计算涨跌，不能把它们当作采集当天的行情。",
-         "<br>".join(market_line(n,r) for n,r in zip(("沪深 300","上证指数"),s["markets"])),[(market_path,"收盘价快照")],"fetch_market_data.py",""),
+         f"行情截至 <strong>{market_dates}</strong>，新闻快照日期为 <strong>{day}</strong>。",[(market_path,"收盘价快照")],"fetch_market_data.py",market_tiles(s["markets"])),
         ("archive","归档留痕","按快照日期写入历史，同一天重跑会替换该天记录。保留稀疏日期和回填标签，不能把记录数当作连续天数。",
          f"<strong>{len(history)} 个快照</strong> · {history_dates} · {marked} 个明确标注为回填。",[("./assets/history.json","历史 JSON")],"update_history.py",""),
         ("charts","生成图表","把统计结果生成静态图片；图表用于展示分布与历史观察，不验证预测能力。",
@@ -161,10 +241,13 @@ def render(root, snapshot):
     ]
     stages = "".join(panel(i,key,title,body,evidence,[*links,(f"scripts/{script}","本步源码")],more)
         for i,(key,title,body,evidence,links,script,more) in enumerate(definitions,1))
-    nav = "".join(f'<a href="#{key}">{i:02} {title}</a>' for i,(key,title,*_) in enumerate(definitions,1))
-    metrics = "".join(metric(k,v) for k,v in (("清洗后标题",s["n_clean"]),("新闻情绪日均分",score_text),("历史快照",len(history)),("行情截至",market_dates)))
+    nav = "".join(f'<a href="#{key}"><span>{i:02}</span>{title}</a>' for i,(key,title,*_) in enumerate(definitions,1))
+    metrics = "".join(metric(k,v) for k,v in (("清洗后标题",s["n_clean"]),("归档快照",len(history)),("行情收盘截至",market_dates)))
     return Template((root/"scripts/templates/pipeline.html").read_text(encoding="utf-8")).substitute(
-        repo=REPO,date=day,daily=f"{REPO}/blob/main/reports/{day}.md",metrics=metrics,nav=nav,stages=stages)
+        repo=REPO,date=day,daily=f"{REPO}/blob/main/reports/{day}.md",metrics=metrics,nav=nav,stages=stages,
+        headline_score=(f"<strong>{score_text}</strong><span class='score-tone'>{('偏正面' if score > .08 else '偏负面' if score < -.08 else '中性')}</span>"
+            if score_text != "无可用读数" else "<strong>无读数</strong>"),
+        trend=sparkline(history),funnel=funnel_chart(s),distribution=label_chart(labels))
 
 
 def main():

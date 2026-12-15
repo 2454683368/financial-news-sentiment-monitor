@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_pipeline_view import load_snapshot, market_snapshot, render  # noqa: E402
+from build_pipeline_view import label_chart, load_snapshot, market_snapshot, render, sparkline  # noqa: E402
 from build_report import build_html  # noqa: E402
 
 
@@ -50,6 +50,33 @@ class PipelineViewTests(unittest.TestCase):
         self.assertTrue(all(page.image_alts))
         self.assertIn("2026-12-14 对比 2026-12-11", html)
         self.assertIn("./daily.html", page.hrefs)
+
+    def test_visuals_use_archived_values(self):
+        s = load_snapshot(ROOT, "2026-12-15")
+        html = render(ROOT,s)
+        for term in ("保留率 98.8%", "55.7%", "15.2%", "29.1%", "最近 14 个有效快照", "+0.0579", "情绪标签分布"):
+            self.assertIn(term, html)
+        self.assertIn("2026-12-14 对比 2026-12-11", html)
+        self.assertEqual(html.count('class="market-tile"'), 2)
+
+    def test_visual_gaps_and_missing_data(self):
+        history = {
+            "2026-12-10":{"sentiment_index":0},
+            "2026-12-11":{"sentiment_index": .03},
+            "2026-12-14":{"sentiment_index": .04,"backfill_source":"rss"},
+            "2026-12-15":{"sentiment_index": .01},
+            "2026-12-16":{"sentiment_index": float("nan")},
+        }
+        svg = sparkline(history)
+        self.assertEqual(svg.count("<polyline"), 2)
+        self.assertEqual(svg.count("<circle"), 4)
+        self.assertIn("回填", svg)
+        self.assertNotIn("2026-12-16", svg)
+        self.assertIn("暂无", sparkline({}))
+        self.assertIn("无有效", label_chart({k:0 for k in ("positive","neutral","negative")}))
+        single = sparkline({"2026-12-10":{"sentiment_index": -.12}})
+        self.assertEqual(single.count("<circle"), 1)
+        self.assertNotIn("<polyline", single)
 
     def test_market_missing_future_and_unsorted(self):
         r = lambda day, value: {"date": day, "close": value}
