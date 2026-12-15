@@ -3,47 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="财经新闻情绪监测项目：查看真实新闻快照、情绪趋势、行情对照及八步数据证据链。">
-<title>财经新闻情绪监测｜数据工作台</title>
-<link rel="stylesheet" href="./assets/pipeline.css?v=3.1">
+<meta name="description" content="逐步核对财经新闻标题的来源、清洗、情绪打分和行情对照。">
+<title>财经新闻情绪监测</title>
+<link rel="stylesheet" href="./assets/pipeline.css?v=4">
+<script defer src="./assets/pipeline.js?v=4"></script>
 </head>
 <body>
-<a class="skip" href="#stages">跳到数据流程</a>
-<header class="top"><div class="shell bar">
-<a class="brand" href="./"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17 9 10l4 4 8-9M15 5h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>财经情绪工作台 <small>鲍相宇的金融数据项目</small></span></a>
-<nav aria-label="项目入口"><a href="./daily.html">中英日报</a><a href="$repo">GitHub ↗</a></nav>
-</div></header>
+<a class="skip" href="#stages">跳到流程证据</a>
+<header class="masthead">
+  <div class="shell header-row">
+    <p class="byline"><strong>鲍相宇</strong><span>金融数据项目</span></p>
+    <nav aria-label="项目入口"><a href="./daily.html">中英日报</a><a href="$repo">GitHub 仓库</a></nav>
+  </div>
+</header>
 <main class="shell">
-<section class="hero" aria-labelledby="title">
-<div class="intro">
-<p class="eyebrow"><span></span> FINANCIAL INTELLIGENCE</p>
-<h1 id="title">财经新闻，<br>读成<span>数据。</span></h1>
-<p class="lede">把公开财经标题变成可查证的情绪日报。看清它怎样采集、为什么过滤、分数从何而来，再和真实收盘行情对照。</p>
-<div class="hero-actions"><a class="button" href="#stages">查看八步流程 <span aria-hidden="true">↓</span></a><a href="$daily">阅读完整日报 ↗</a></div>
-</div>
-<div class="terminal">
-<div class="terminal-top"><span>NEWS SENTIMENT / 新闻情绪日均分</span><time datetime="$date">$date</time></div>
-<div class="terminal-score">$headline_score</div>
-$trend
-<div class="terminal-foot">$metrics</div>
-</div>
-</section>
-<section class="overview" aria-labelledby="overview-title">
-<div class="section-head"><div><p class="section-kicker">01 / SNAPSHOT</p><h2 id="overview-title">一眼读懂这期数据</h2></div><p>新闻采集快照 <time datetime="$date">$date</time></p></div>
-<div class="overview-grid">
-<article class="visual-card"><p class="viz-kicker">DATA FLOW</p><h3>新闻处理漏斗</h3>$funnel</article>
-<article class="visual-card"><p class="viz-kicker">LABEL MIX</p><h3>情绪标签分布</h3>$distribution</article>
-</div>
-</section>
-<div class="workspace">
-<aside class="index-panel"><p class="section-kicker">流程索引 / 8 步</p><nav class="step-nav" aria-label="流程导航">$nav</nav></aside>
-<section id="stages" aria-labelledby="stage-title">
-<div class="section-head"><div><p class="section-kicker">02 / PIPELINE</p><h2 id="stage-title">从采集到发布</h2></div><p>每一步都有对应的产物或源码</p></div>
-<div class="stage-grid">$stages</div>
-</section>
-</div>
-<section class="limits" id="limits"><p class="section-kicker">03 / INTERPRETATION</p><h2>如何读这些数据</h2>
-<ul><li>样本只包含有限来源的标题，不代表新闻全文或全市场，筛选规则也会误判。</li><li>新闻日期是采集日期，行情日期是实际收盘日。两者并列观察，不代表因果或预测能力。</li><li>历史归档含回填，日期并不总是连续；市场数据也可能沿用最近可得的收盘记录。</li></ul></section>
+  <div class="page-head">
+    <h1>财经新闻情绪监测</h1>
+    <p>沿着采集、清洗和打分的记录，核对一份日报是怎么做出来的。</p>
+    <dl class="snapshot-meta"><div><dt>新闻采集快照</dt><dd><time datetime="$date">$date</time></dd></div><div><dt>行情收盘截至</dt><dd>$market_dates</dd></div></dl>
+  </div>
+  <section id="stages" class="casework" aria-labelledby="case-title">
+    <div class="section-head"><h2 id="case-title">流程证据</h2><p>选择步骤查看对应的记录和代码</p></div>
+    <div class="workspace" data-stage-workspace>
+      <nav class="step-nav" aria-label="八步流程">$nav</nav>
+      <div class="stage-deck">$stages</div>
+    </div>
+  </section>
+  <section class="overview" aria-labelledby="overview-title">
+    <div class="section-head"><h2 id="overview-title">本期汇总</h2><p>以下统计是整个快照，不是上方单条标题的结果</p></div>
+    <div class="overview-grid">
+      <figure class="trend-panel">
+        <figcaption><strong>新闻情绪趋势</strong><a href="./assets/history.json">数据记录</a></figcaption>
+        $trend
+      </figure>
+      <div class="totals">
+        <div class="total">
+          <h3>新闻情绪日均分</h3>
+          <p class="mean">$headline_score</p>
+          $distribution
+        </div>
+        <div class="total"><h3>标题筛选</h3>$funnel</div>
+      </div>
+    </div>
+  </section>
+  <section class="limits" id="limits" aria-labelledby="limits-title"><h2 id="limits-title">读数说明</h2>
+    <p>情绪分来自有限来源的新闻标题，不代表新闻全文或整个市场。归档含回填且日期可能不连续。行情按实际收盘日取值，与新闻并列仅作观察，不作投资建议或因果判断。</p>
+  </section>
 </main>
-<footer class="shell foot"><span>鲍相宇 · 金融数据项目</span><a href="$repo">查看 GitHub 仓库 ↗</a></footer>
+<footer class="shell foot"><a href="$daily">本期归档</a><a href="$repo">项目代码与说明</a></footer>
 </body></html>

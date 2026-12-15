@@ -72,17 +72,14 @@ def load_snapshot(root, day):
 
 def link(path, title):
     url = path if path.startswith(("./", REPO + "/")) else f"{REPO}/blob/main/{path}"
-    return f'<a href="{escape(url, quote=True)}">{escape(title)} ↗</a>'
-
-
-def metric(label, value):
-    return f'<div class="metric"><span>{escape(label)}</span><b>{escape(str(value))}</b></div>'
+    return f'<a href="{escape(url, quote=True)}">{escape(title)}</a>'
 
 
 def panel(index, key, title, text, evidence, links, extra=""):
     return (
         f'<article class="stage" id="{key}"><header class="stage-head"><span class="stage-no">{index:02}</span>'
-        f'<h3>{title}</h3></header><p>{text}</p><div class="evidence">{evidence}</div>{extra}'
+        f'<h3>{title}</h3></header>{extra if key == "score" else ""}<p>{text}</p>'
+        f'<div class="evidence">{evidence}</div>{extra if key != "score" else ""}'
         f'<div class="stage-links">{"".join(link(p,t) for p,t in links)}</div></article>'
     )
 
@@ -133,15 +130,15 @@ def sparkline(history):
             segments.append([])
         segments[-1].append(point)
     grid = []
-    for score, color, dash in ((.08,"#709379","3 4"),(0,"#a1bfaa","none"),(-.08,"#709379","3 4")):
+    for score, color, dash in ((.08,"#8dabc9","3 4"),(0,"#6b829a","none"),(-.08,"#8dabc9","3 4")):
         grid.append(f'<path d="M14 {y(score):.1f}H410" stroke="{color}" stroke-dasharray="{dash}" fill="none"/>')
-    bands = f'<rect x="14" y="{y(.08):.1f}" width="396" height="{y(-.08)-y(.08):.1f}" rx="3" fill="#426b54" opacity=".42"/>'
+    bands = f'<rect x="14" y="{y(.08):.1f}" width="396" height="{y(-.08)-y(.08):.1f}" rx="3" fill="#c9ddf0" opacity=".42"/>'
     strokes = "".join(
-        '<polyline points="'+" ".join(f"{px:.1f},{py:.1f}" for px,py,*_ in seg)+'" fill="none" stroke="#daf88c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+        '<polyline points="'+" ".join(f"{px:.1f},{py:.1f}" for px,py,*_ in seg)+'" fill="none" stroke="#295f9b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
         for seg in segments if len(seg) > 1
     )
     dots = "".join(
-        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{4 if i == len(coords)-1 else 2.4}" fill="{"#183b2e" if backfill else "#e3ffae"}" stroke="#d8f683" stroke-width="1.3">'
+        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{4 if i == len(coords)-1 else 2.4}" fill="{"#f1f5f9" if backfill else "#2e6da5"}" stroke="#234e87" stroke-width="1.3">'
         f'<title>{when.isoformat()}：{value:+.4f}{"（回填）" if backfill else ""}</title></circle>'
         for i,(px,py,when,value,backfill) in enumerate(coords)
     )
@@ -185,6 +182,41 @@ def market_tiles(markets):
     return '<div class="market-tiles">'+"".join(cards)+'</div>'
 
 
+def title_line(root, path, title):
+    """Deep-link when the source JSON preserves the one-field-per-line layout."""
+    needles = {json.dumps(title, ensure_ascii=False), json.dumps(title)}
+    file = root / path
+    if not file.is_file():
+        return None
+    for index, line in enumerate(file.read_text(encoding="utf-8").splitlines(), 1):
+        prefix = '"title":'
+        line = line.lstrip()
+        if line.startswith(prefix) and line[len(prefix):].strip().rstrip(",") in needles:
+            return f"{path}#L{index}"
+    return None
+
+
+def example_review(example):
+    if not example:
+        return '<p class="muted">本期没有可核对的单条打分记录。</p>'
+    source = example.get("source") or "未标来源"
+    source_text = escape(SOURCE.get(source, source))
+    model, rule = example["model_score"], example["rule_score"]
+    model_contribution = .4*(model-.5)
+    rule_contribution = .6*(rule/3)
+    total = example["hybrid_score"]
+    return (
+        '<section class="sample" aria-label="单条标题评分示例">'
+        f'<p class="record-name">评分示例 · {source_text}</p>'
+        f'<blockquote>{escape(example["title"])}</blockquote>'
+        '<dl class="record-results">'
+        f'<div><dt>模型贡献</dt><dd>{model_contribution:+.4f}</dd><small>原模型分 {model:.4f}</small></div>'
+        f'<div><dt>规则贡献</dt><dd>{rule_contribution:+.4f}</dd><small>原规则分 {rule:+.4f}</small></div>'
+        f'<div class="result"><dt>混合分</dt><dd>{total:+.4f}</dd><small>{LABEL[example["sentiment_label"]]}</small></div>'
+        '</dl><p class="record-foot">示例按混合分选取，不代表整个样本。分项按存档精度计算，末位可能有舍入差。</p></section>'
+    )
+
+
 def render(root, snapshot):
     s = snapshot
     day = s["day"]
@@ -205,14 +237,13 @@ def render(root, snapshot):
     evidence_filter = ""
     if dropped and isinstance(dropped[0].get("title"), str):
         evidence_filter = f"<details><summary>看一条被过滤的标题</summary><p>{escape(dropped[0]['title'])}</p><p class=\"muted\">被规则命中不等于新闻质量差，仍可能误删。</p></details>"
-    example_block = ""
-    if example:
-        example_block = (
-            "<details open><summary>标题拆分示例</summary>"
-            f"<p>{escape(example['title'])}</p><p class=\"muted\">SnowNLP {example['model_score']:.4f} · "
-            f"规则分 {example['rule_score']:+.4f} · 混合分 <strong>{example['hybrid_score']:+.4f}</strong>"
-            f" · {LABEL[example['sentiment_label']]}</p></details>"
-        )
+    example_block = example_review(example)
+    scored_example = title_line(root, scored_path, example["title"]) if example else None
+    raw_example = title_line(root, raw_path, example["title"]) if example else None
+    scored_links = [(scored_example, "核对这条打分")] if scored_example else []
+    if raw_example:
+        scored_links.append((raw_example, "核对原标题记录"))
+    scored_links.append((scored_path, "全部标题打分"))
     image_files = [("label_distribution","正 / 中 / 负标签分布"),("topic_distribution","主题分布"),
                    ("sentiment_history","历史新闻情绪"),("sentiment_vs_hs300_history","历史情绪与沪深 300 并列展示")]
     charts = "".join(chart(n,t) for n,t in image_files if (root / "docs/assets" / (n + ".png")).is_file())
@@ -227,7 +258,7 @@ def render(root, snapshot):
         ("clean","规则清洗","规范空白、移除时间前缀，过滤过短标题、活动入口等噪声，再按规范化标题去重。",
          f"<strong>{s['n_clean']} 条保留</strong> · 规则过滤 {count(s['drops'])} 条 · {remainder}。",[(clean_path,"清洗产物")],"clean_news.py",evidence_filter),
         ("score","情绪打分","模型分先减 0.5，再与规则分融合：<code>0.4 × (SnowNLP − 0.5) + 0.6 × (规则分 ÷ 3)</code>。标题混合分大于 +0.08 为正面，小于 −0.08 为负面，其余为中性。",
-         f"<strong>日均 {score_text}</strong> · 正 {labels['positive']} / 中 {labels['neutral']} / 负 {labels['negative']} · 共 {s['n_scored']} 条。",[(scored_path,"逐条打分")],"sentiment_analysis.py",example_block),
+         f"<strong>日均 {score_text}</strong> · 正 {labels['positive']} / 中 {labels['neutral']} / 负 {labels['negative']} · 共 {s['n_scored']} 条。",scored_links,"sentiment_analysis.py",example_block),
         ("market","行情对照","用 AkShare 取得沪深 300 和上证指数收盘价。最近两个可用交易日的收盘价计算涨跌，不能把它们当作采集当天的行情。",
          f"行情截至 <strong>{market_dates}</strong>，新闻快照日期为 <strong>{day}</strong>。",[(market_path,"收盘价快照")],"fetch_market_data.py",market_tiles(s["markets"])),
         ("archive","归档留痕","按快照日期写入历史，同一天重跑会替换该天记录。保留稀疏日期和回填标签，不能把记录数当作连续天数。",
@@ -241,10 +272,9 @@ def render(root, snapshot):
     ]
     stages = "".join(panel(i,key,title,body,evidence,[*links,(f"scripts/{script}","本步源码")],more)
         for i,(key,title,body,evidence,links,script,more) in enumerate(definitions,1))
-    nav = "".join(f'<a href="#{key}"><span>{i:02}</span>{title}</a>' for i,(key,title,*_) in enumerate(definitions,1))
-    metrics = "".join(metric(k,v) for k,v in (("清洗后标题",s["n_clean"]),("归档快照",len(history)),("行情收盘截至",market_dates)))
+    nav = "".join(f'<a href="#{key}"><span class="index">{i:02}</span>{title}</a>' for i,(key,title,*_) in enumerate(definitions,1))
     return Template((root/"scripts/templates/pipeline.html").read_text(encoding="utf-8")).substitute(
-        repo=REPO,date=day,daily=f"{REPO}/blob/main/reports/{day}.md",metrics=metrics,nav=nav,stages=stages,
+        repo=REPO,date=day,daily=f"{REPO}/blob/main/reports/{day}.md",market_dates=market_dates,nav=nav,stages=stages,
         headline_score=(f"<strong>{score_text}</strong><span class='score-tone'>{('偏正面' if score > .08 else '偏负面' if score < -.08 else '中性')}</span>"
             if score_text != "无可用读数" else "<strong>无读数</strong>"),
         trend=sparkline(history),funnel=funnel_chart(s),distribution=label_chart(labels))

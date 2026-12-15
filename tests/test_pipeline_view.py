@@ -45,7 +45,7 @@ class PipelineViewTests(unittest.TestCase):
         for key in ("ingest","clean","score","market","archive","charts","report","publish"):
             self.assertEqual(page.ids.count(key), 1)
             self.assertIn("#" + key, page.hrefs)
-        self.assertFalse(page.scripts)
+        self.assertEqual(page.scripts, [{"defer":None, "src":"./assets/pipeline.js?v=4"}])
         self.assertEqual(len(page.image_alts), 4)
         self.assertTrue(all(page.image_alts))
         self.assertIn("2026-12-14 对比 2026-12-11", html)
@@ -54,10 +54,20 @@ class PipelineViewTests(unittest.TestCase):
     def test_visuals_use_archived_values(self):
         s = load_snapshot(ROOT, "2026-12-15")
         html = render(ROOT,s)
-        for term in ("保留率 98.8%", "55.7%", "15.2%", "29.1%", "最近 14 个有效快照", "+0.0579", "情绪标签分布"):
+        for term in ("保留率 98.8%", "55.7%", "15.2%", "29.1%", "最近 14 个有效快照", "+0.0579", "新闻情绪日均分"):
             self.assertIn(term, html)
         self.assertIn("2026-12-14 对比 2026-12-11", html)
         self.assertEqual(html.count('class="market-tile"'), 2)
+
+    def test_example_scores_and_source_deep_links(self):
+        s = load_snapshot(ROOT, "2026-12-15")
+        html = render(ROOT, s)
+        self.assertIn("模型贡献", html)
+        self.assertIn("规则贡献", html)
+        self.assertIn("核对这条打分", html)
+        self.assertIn("核对原标题记录", html)
+        self.assertIn("sentiment_2026-12-15.json#L", html)
+        self.assertIn("news_2026-12-15.json#L", html)
 
     def test_visual_gaps_and_missing_data(self):
         history = {
