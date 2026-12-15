@@ -4,6 +4,8 @@ import argparse
 import json
 from collections import Counter
 from datetime import datetime
+from html import escape
+from build_pipeline_view import market_snapshot
 from pathlib import Path
 
 
@@ -121,41 +123,13 @@ def select_examples(items: list[dict], label_name: str, limit: int = 5) -> list[
     fallback = [x["title"] for x in pool if x["title"] not in preferred]
     return (preferred + fallback)[:limit]
 
-def calc_return(series: list[dict]) -> float:
-    if len(series) < 2:
-        return 0.0
-    prev_close = float(series[-2]["close"])
-    latest_close = float(series[-1]["close"])
-    return round((latest_close / prev_close - 1) * 100, 2)
-
-
-def market_linkage_comment(score: float, hs300_ret: float, sh_ret: float, history_len: int) -> str:
-    tone = classify_index(score)
-    suffix = "当前历史样本较短，后续需继续积累。" if history_len < 5 else "当前已具备基础连续样本，可继续观察趋势稳定性。"
-    if score > 0.08 and hs300_ret > 0:
-        return f"当日新闻情绪为{tone}，沪深300与上证指数分别上涨 {hs300_ret}% / {sh_ret}%，情绪与市场方向大体一致。{suffix}"
-    if score < -0.08 and hs300_ret < 0:
-        return f"当日新闻情绪为{tone}，沪深300与上证指数分别下跌 {abs(hs300_ret)}% / {abs(sh_ret)}%，情绪与市场方向大体一致。{suffix}"
-    return f"当日新闻情绪为{tone}，沪深300 / 上证指数涨跌幅分别为 {hs300_ret}% / {sh_ret}%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。{suffix}"
-
-
-def market_linkage_comment_en(score: float, hs300_ret: float, sh_ret: float, history_len: int) -> str:
-    tone = classify_index_en(score)
-    suffix = "History is still short and needs more daily samples." if history_len < 5 else "A basic continuous sample is now available for further observation."
-    if score > 0.08 and hs300_ret > 0:
-        return f"Daily news sentiment is {tone}, while HS300 and SH Index rose {hs300_ret}% / {sh_ret}% respectively. News tone and market direction are broadly aligned. {suffix}"
-    if score < -0.08 and hs300_ret < 0:
-        return f"Daily news sentiment is {tone}, while HS300 and SH Index fell {abs(hs300_ret)}% / {abs(sh_ret)}% respectively. News tone and market direction are broadly aligned. {suffix}"
-    return f"Daily news sentiment is {tone}, while HS300 / SH Index moved {hs300_ret}% / {sh_ret}%. This is better interpreted as neutral tone or short-term divergence rather than a clean same-direction confirmation. {suffix}"
-
-
-def build_html(today: str, score: float, tone: str, count: int, dropped: int, topics, keywords, positive_titles, negative_titles, linkage_text: str, linkage_text_en: str, hs300_ret: float, sh_ret: float, today_take_zh: str, today_take_en: str) -> str:
-    topic_html_zh = ''.join([f'<li><strong>{t}</strong>: {c}</li>' for t, c in topics[:6]])
-    topic_html_en = ''.join([f'<li><strong>{TOPIC_EN.get(t, t)}</strong>: {c}</li>' for t, c in topics[:6]])
-    keyword_html_zh = ''.join([f'<li><strong>{k}</strong>: {c}</li>' for k, c in keywords[:8]])
-    keyword_html_en = ''.join([f'<li><strong>{KEYWORD_EN.get(k, k)}</strong>: {c}</li>' for k, c in keywords[:8]])
-    pos_html = ''.join([f'<li>{x}</li>' for x in positive_titles])
-    neg_html = ''.join([f'<li>{x}</li>' for x in negative_titles])
+def build_html(today: str, score: float, tone: str, count: int, dropped: int, topics, keywords, positive_titles, negative_titles, linkage_text: str, linkage_text_en: str, hs300_ret: str, sh_ret: str, today_take_zh: str, today_take_en: str) -> str:
+    topic_html_zh = ''.join([f'<li><strong>{escape(t)}</strong>: {c}</li>' for t, c in topics[:6]])
+    topic_html_en = ''.join([f'<li><strong>{escape(TOPIC_EN.get(t, t))}</strong>: {c}</li>' for t, c in topics[:6]])
+    keyword_html_zh = ''.join([f'<li><strong>{escape(k)}</strong>: {c}</li>' for k, c in keywords[:8]])
+    keyword_html_en = ''.join([f'<li><strong>{escape(KEYWORD_EN.get(k, k))}</strong>: {c}</li>' for k, c in keywords[:8]])
+    pos_html = ''.join([f'<li>{escape(x)}</li>' for x in positive_titles])
+    neg_html = ''.join([f'<li>{escape(x)}</li>' for x in negative_titles])
     tone_en = classify_index_en(score)
     return f"""<!doctype html>
 <html lang="zh-CN">
@@ -177,17 +151,23 @@ def build_html(today: str, score: float, tone: str, count: int, dropped: int, to
     .badge {{ display:inline-block; padding:6px 10px; border-radius:999px; background:#dbeafe; color:#1d4ed8; font-size:14px; margin-top:8px; }}
     [data-lang] {{ display:none; }}
     [data-lang].active {{ display:block; }}
+    html:not(.lang-ready) [data-lang="zh"] {{ display:block; }}
   </style>
   <script>
     function setLang(lang) {{
-      localStorage.setItem('site_lang', lang);
+      try {{ localStorage.setItem('site_lang', lang); }} catch {{ /* language still works */ }}
       document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
       document.querySelectorAll('[data-lang="' + lang + '"]').forEach(el => el.classList.add('active'));
       document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
       document.getElementById('btn-' + lang).classList.add('active');
+      document.documentElement.classList.add('lang-ready');
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     }}
-    window.addEventListener('DOMContentLoaded', () => setLang(localStorage.getItem('site_lang') || 'zh'));
+    window.addEventListener('DOMContentLoaded', () => {{
+      let lang = 'zh';
+      try {{ if (localStorage.getItem('site_lang') === 'en') lang = 'en'; }} catch {{ /* use default */ }}
+      setLang(lang);
+    }});
   </script>
 </head>
 <body>
@@ -214,19 +194,19 @@ def build_html(today: str, score: float, tone: str, count: int, dropped: int, to
       <li><strong>当日基调</strong>: {tone}</li>
       <li><strong>清洗后新闻数</strong>: {count}</li>
       <li><strong>过滤噪声数</strong>: {dropped}</li>
-      <li><strong>沪深300日收益率</strong>: {hs300_ret}%</li>
-      <li><strong>上证指数日收益率</strong>: {sh_ret}%</li>
+      <li><strong>沪深 300 最近可得涨跌</strong>: {escape(hs300_ret)}</li>
+      <li><strong>上证指数最近可得涨跌</strong>: {escape(sh_ret)}</li>
     </ul>
     <ul data-lang="en">
       <li><strong>Daily sentiment index</strong>: {score}</li>
       <li><strong>Daily tone</strong>: {tone_en}</li>
       <li><strong>Cleaned news count</strong>: {count}</li>
       <li><strong>Dropped noisy items</strong>: {dropped}</li>
-      <li><strong>HS300 daily return</strong>: {hs300_ret}%</li>
-      <li><strong>SH Index daily return</strong>: {sh_ret}%</li>
+      <li><strong>HS300 latest available change</strong>: {escape(hs300_ret)}</li>
+      <li><strong>SH Index latest available change</strong>: {escape(sh_ret)}</li>
     </ul>
-    <p data-lang="zh"><a href="./latest.md">查看最新 Markdown 日报</a> · <a href="./STATUS.md">项目状态</a></p>
-    <p data-lang="en"><a href="./latest.md">View latest markdown report</a> · <a href="./STATUS.md">Project status</a></p>
+    <p data-lang="zh"><a href="./">八步流程</a> · <a href="./latest.md">查看最新 Markdown 日报</a> · <a href="./STATUS.md">项目状态</a></p>
+    <p data-lang="en"><a href="./">Pipeline walkthrough</a> · <a href="./latest.md">View latest markdown report</a> · <a href="./STATUS.md">Project status</a></p>
   </div>
 
   <div class="card">
@@ -251,14 +231,14 @@ def build_html(today: str, score: float, tone: str, count: int, dropped: int, to
       <li>从少量相对稳定的公开财经新闻源抓取标题。</li>
       <li>通过规则过滤、去重、域名排除等方式清洗标题。</li>
       <li>情绪评分采用 SnowNLP + 财经关键词规则 的混合方案。</li>
-      <li>市场联动不仅看单日情绪，也关注近 3 日滚动情绪，因为新闻影响常具有滞后性和持续发酵效应。</li>
+      <li>市场联动不仅看单日情绪，也关注近 3 个快照的滚动读数；快照并不保证连续。</li>
       <li>随着历史样本积累，多日联动分析会越来越有信息量。</li>
     </ul>
     <ul data-lang="en">
       <li>Headlines are collected from a small set of relatively stable public financial sources.</li>
       <li>Titles are cleaned with rule-based filtering, deduplication, and domain exclusion.</li>
       <li>Sentiment uses a hybrid score: SnowNLP + finance-specific keyword rules.</li>
-      <li>Market linkage looks beyond same-day sentiment and also tracks a 3-day rolling sentiment view, since news effects often have lag and persistence.</li>
+      <li>Market linkage looks beyond same-day sentiment and also tracks a rolling view over three snapshots, which need not be on consecutive days.</li>
       <li>Historical linkage becomes more informative as daily samples accumulate.</li>
     </ul>
   </div>
@@ -334,8 +314,8 @@ def build_html(today: str, score: float, tone: str, count: int, dropped: int, to
     </div>
   </div>
   <footer class="muted" style="margin:32px 0 16px; font-size:14px;">
-    <div data-lang="zh">仓库：<a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="../CHANGELOG.md">更新记录</a> · 本页由 OpenClaw 定时更新</div>
-    <div data-lang="en">Repo: <a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="../CHANGELOG.md">Changelog</a> · This page is updated on schedule by OpenClaw</div>
+    <div data-lang="zh">仓库：<a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="https://github.com/2454683368/financial-news-sentiment-monitor/blob/main/CHANGELOG.md">更新记录</a> · 本页由 OpenClaw 定时更新</div>
+    <div data-lang="en">Repo: <a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="https://github.com/2454683368/financial-news-sentiment-monitor/blob/main/CHANGELOG.md">Changelog</a> · This page is updated on schedule by OpenClaw</div>
   </footer>
 </body>
 </html>
@@ -352,24 +332,6 @@ def latest_available_date() -> str:
     return latest
 
 
-
-def build_today_take(score: float, hs300_ret: float, sh_ret: float, topic_counts: list[tuple[str, int]], keyword_counts: list[tuple[str, int]]) -> tuple[str, str]:
-    filtered_topics = [x for x in topic_counts if x[0] != '其他']
-    top_topics = '、'.join([x[0] for x in filtered_topics[:2]]) if filtered_topics else '综合财经信息'
-    top_topics_en = ', '.join([TOPIC_EN.get(x[0], x[0]) for x in filtered_topics[:2]]) if filtered_topics else 'general finance news'
-    top_keywords = '、'.join([x[0] for x in keyword_counts[:2]]) if keyword_counts else '综合因素'
-    top_keywords_en = ', '.join([KEYWORD_EN.get(x[0], x[0]) for x in keyword_counts[:2]]) if keyword_counts else 'mixed factors'
-
-    if score <= -0.12:
-        zh = f"今日市场信息面偏谨慎，负面扰动主要来自{top_topics}相关线索，尤其是{top_keywords}。沪深300/上证分别录得 {hs300_ret}% / {sh_ret}% ，情绪读数与市场走弱方向基本一致，当前更适合作为风险偏好变化的观察面板。"
-        en = f"Today's information backdrop is cautious, with downside pressure mainly linked to {top_topics_en}, especially around {top_keywords_en}. HS300 / SH Index moved {hs300_ret}% / {sh_ret}%, broadly consistent with the weaker sentiment reading. At this stage, the dashboard is better used as a risk-appetite monitoring panel than a directional predictor."
-    elif score >= 0.12:
-        zh = f"今日新闻情绪整体偏乐观，积极信号主要集中在{top_topics}，关键词上以{top_keywords}为主。沪深300/上证分别变动 {hs300_ret}% / {sh_ret}% ，可作为观察情绪改善与市场表现是否共振的轻量看板。"
-        en = f"Today's news tone is optimistic, with constructive signals mainly concentrated in {top_topics_en}, led by {top_keywords_en}. HS300 / SH Index moved {hs300_ret}% / {sh_ret}%, making the dashboard useful for observing whether improving sentiment is aligning with market performance."
-    else:
-        zh = f"今日日内信息面整体偏均衡，市场关注点集中在{top_topics}，关键词主要围绕{top_keywords}展开。沪深300/上证分别变动 {hs300_ret}% / {sh_ret}% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。"
-        en = f"Today's information flow is broadly balanced, with attention centered on {top_topics_en} and keywords led by {top_keywords_en}. HS300 / SH Index moved {hs300_ret}% / {sh_ret}%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal."
-    return zh, en
 
 def main() -> None:
     args = parse_args()
@@ -393,13 +355,19 @@ def main() -> None:
     keyword_counts = detect_keywords(titles)
     score = sentiment['daily_sentiment_index']
     tone = classify_index(score)
-    hs300_ret = calc_return(market['hs300'])
-    sh_ret = calc_return(market['sh_index'])
-    linkage_text = market_linkage_comment(score, hs300_ret, sh_ret, len(history))
-    linkage_text_en = market_linkage_comment_en(score, hs300_ret, sh_ret, len(history))
-    today_take_zh, today_take_en = build_today_take(score, hs300_ret, sh_ret, topic_counts, keyword_counts)
+    def market_text(rows):
+        session, previous, value = market_snapshot(rows, today)
+        return f"{value:+.2f}% ({session}; prev. {previous})" if value is not None else "N/A"
 
-    report = f"""# Daily Financial Sentiment Report - {today}\n\n## 1. Daily Sentiment Snapshot\n- Total cleaned news items: {sentiment['count']}\n- Dropped noisy items: {clean.get('dropped_count', 0)}\n- Daily sentiment index: {score}\n- Daily tone: {tone}\n- Label counts: {sentiment['label_counts']}\n- HS300 daily return: {hs300_ret}%\n- SH Index daily return: {sh_ret}%\n\n## 2. Sentiment-Market Linkage\n- {linkage_text}\n\n## 3. Topic Distribution\n"""
+    hs300_ret = market_text(market.get('hs300', []))
+    sh_ret = market_text(market.get('sh_index', []))
+    linkage_text = f"新闻采集快照为 {today}，情绪为{tone}。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。"
+    linkage_text_en = f"Headline snapshot: {today}. Index moves use the latest two available closes. The dates can differ, and comparison is descriptive only."
+    focus = '、'.join(topic for topic, _ in topic_counts if topic != '其他') or '综合财经信息'
+    today_take_zh = f"新闻标题的整体情绪为{tone}，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：{focus}。"
+    today_take_en = f"Headline tone: {classify_index_en(score)}. Topics and sample headlines explain the reading; the market comparison does not predict direction."
+
+    report = f"""# Daily Financial Sentiment Report - {today}\n\n## 1. Daily Sentiment Snapshot\n- Total cleaned news items: {sentiment['count']}\n- Dropped noisy items: {clean.get('dropped_count', 0)}\n- Daily sentiment index: {score}\n- Daily tone: {tone}\n- Label counts: {sentiment['label_counts']}\n- HS300 latest available change: {hs300_ret}\n- SH Index latest available change: {sh_ret}\n\n## 2. Sentiment-Market Linkage\n- {linkage_text}\n\n## 3. Topic Distribution\n"""
     for topic, count in topic_counts[:6]:
         report += f"- {topic}: {count}\n"
     report += "\n## 4. Keyword Signals\n"
@@ -425,19 +393,19 @@ def main() -> None:
     report_path = REPORTS_DIR / f"{today}.md"
     latest_path = DOCS_DIR / "latest.md"
     index_md_path = DOCS_DIR / "index.md"
-    index_html_path = DOCS_DIR / "index.html"
+    daily_html_path = DOCS_DIR / "daily.html"
     report_path.write_text(report, encoding="utf-8")
     latest_path.write_text(report, encoding="utf-8")
     index_md_path.write_text(
-        f"# Financial News Sentiment Monitor\n\nLatest report: [Daily Report {today}](./latest.md)\n\n- Latest sentiment tone: {tone}\n- Cleaned news count: {sentiment['count']}\n- Dropped noisy items: {clean.get('dropped_count', 0)}\n- HS300 daily return: {hs300_ret}%\n- SH Index daily return: {sh_ret}%\n- History length: {len(history)}\n- Visual assets: label distribution / topic distribution / sentiment history / sentiment vs HS300 history\n\nThis page is updated automatically.\n",
+        f"# Financial News Sentiment Monitor\n\nLatest report: [Daily Report {today}](./latest.md)\n\n- Latest sentiment tone: {tone}\n- Cleaned news count: {sentiment['count']}\n- Dropped noisy items: {clean.get('dropped_count', 0)}\n- HS300 latest available change: {hs300_ret}\n- SH Index latest available change: {sh_ret}\n- History length: {len(history)}\n- Visual assets: label distribution / topic distribution / sentiment history / sentiment vs HS300 history\n\nThis page is updated automatically.\n",
         encoding="utf-8",
     )
-    index_html_path.write_text(
+    daily_html_path.write_text(
         build_html(today, score, tone, sentiment['count'], clean.get('dropped_count', 0), topic_counts, keyword_counts, positive_titles, negative_titles, linkage_text, linkage_text_en, hs300_ret, sh_ret, today_take_zh, today_take_en),
         encoding='utf-8'
     )
     print(f"report generated: {report_path}")
-    print(f"html landing page generated: {index_html_path}")
+    print(f"html landing page generated: {daily_html_path}")
 
 
 if __name__ == "__main__":

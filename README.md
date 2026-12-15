@@ -1,74 +1,39 @@
-# Financial News Sentiment Monitor / 财经新闻情绪与市场波动监测
+# 财经新闻情绪监测
 
-A lightweight, explainable, and continuously updating financial-tech project.
+把公开财经新闻标题变成一份可追溯的日报：从哪里抓到标题、哪些被过滤、分数怎样算，以及如何与你看到的指数行情一起读。
 
-一个轻量、可解释、可持续更新的金融科技展示项目。
+**[打开八步流程工作台](https://2454683368.github.io/financial-news-sentiment-monitor/)** · [中英双语日报](https://2454683368.github.io/financial-news-sentiment-monitor/daily.html) · [最新 Markdown 日报](docs/latest.md)
 
-## What this project does / 项目做什么
-- Collects financial news headlines daily / 每日抓取财经新闻标题
-- Cleans noisy, duplicate, and low-value items / 清洗噪声、重复和低价值内容
-- Builds a hybrid sentiment score / 构建混合情绪评分
-- Fetches market index data such as HS300 and SH Index / 抓取沪深300与上证指数数据
-- Generates charts, reports, and a GitHub Pages landing page / 生成图表、日报和 GitHub Pages 展示页
-- Supports OpenClaw scheduled automation / 支持 OpenClaw 定时自动运行
+## 从标题到发布
 
-## Core methodology / 核心方法
-1. **Data ingestion / 数据抓取**  
-   Collect headlines from a small set of relatively stable public sources.  
-   从少量相对稳定的公开新闻源抓取标题。
+| 环节 | 看什么 |
+| --- | --- |
+| [01 新闻采集](scripts/ingest_news.py) | 新浪财经、中证网的公开栏目；查看快照中的标题、链接与实际入样来源 |
+| [02 规则清洗](scripts/clean_news.py) | 规范化、去重、过滤，并核对保留数与规则剔除样例 |
+| [03 情绪打分](scripts/sentiment_analysis.py) | 用 SnowNLP 和财经词规则做混合分，逐条查看模型分、规则分、混合分与标签 |
+| [04 行情对照](scripts/fetch_market_data.py) | 沪深 300 与上证指数最近可得的两个交易日收盘价，区分新闻日期和行情日期 |
+| [05 历史归档](scripts/update_history.py) | [快照历史](docs/assets/history.json)按日期更新，标注可辨识的回填 |
+| [06 生成图表](scripts/build_charts.py) | 正中负标签、主题分布、历史情绪与指数对照 |
+| [07 形成日报](scripts/build_report.py) | 主题、关键词、标题样例与双语摘要 |
+| [08 发布页面](scripts/publish_github.py) | [流程页生成器](scripts/build_pipeline_view.py)从归档渲染 HTML；显式启用发布才提交并推送 |
 
-2. **Cleaning / 数据清洗**  
-   Remove roadshows, institution homepages, event pages, and duplicate titles.  
-   过滤说明会、机构主页、活动页和重复标题。
+## 用已保存的数据离线复现
 
-3. **Sentiment scoring / 情绪打分**  
-   Combine SnowNLP model output with finance-specific keyword rules.  
-   用 SnowNLP 与财经关键词规则做混合评分。
+在仓库根目录运行：
 
-4. **Market linkage / 市场联动**  
-   Compare sentiment readings with HS300 / SH Index daily returns.  
-   将情绪读数与沪深300 / 上证指数日收益进行对照。
-
-5. **History accumulation / 历史积累**  
-   Store daily snapshots for future multi-day trend analysis.  
-   存储每日快照，为多日趋势分析做准备。
-
-## Daily usage / 日常运行方式
 ```bash
-source .venv/bin/activate
-python scripts/run_daily.py --publish
+python scripts/build_pipeline_view.py --date 2026-12-15 --output /tmp/pipeline-2026-12-15.html
+python -m unittest discover -s tests -v
 ```
 
-Or use the one-shot shell entry / 或者直接用一键入口：
-```bash
-./scripts/run_daily_job.sh
-```
+重放直接读归档的 JSON，不请求新闻或行情、不提交、不推送。若要本地浏览图表，把生成页放在 `docs/` 下；不带 `--output` 会生成正式工作台。中英日报用 `python scripts/build_report.py --date 2026-12-15` 重建；此命令会更新本地的日报产物。
 
-## Current stage / 当前阶段
-- End-to-end pipeline is running / 全流程已跑通
-- GitHub Pages is live / GitHub Pages 已上线
-- Visual charts are available / 可视化图表已接入
-- Historical accumulation has started / 历史数据积累已开始
-- OpenClaw automation is configured / OpenClaw 自动调度已配置
-- Source quality and sentiment robustness are still improving / 数据源质量和情绪稳健性仍在持续优化
+实时执行需先安装 `requirements.txt` 中的依赖，然后运行 `python scripts/run_daily.py`。只在确实需要发布且已检查 Git 工作区时加 `--publish`。
 
-## Repository structure / 仓库结构
-- `scripts/` runnable pipeline scripts / 可执行脚本
-- `data/` raw and processed data / 原始与处理后数据
-- `reports/` generated markdown reports / 生成的日报
-- `docs/` GitHub Pages content / Pages 页面内容
-- `docs/assets/` charts and history files / 图表与历史快照
-- `config/` source and settings config / 配置文件
+## 如何解读
 
-## Why this project matters / 为什么这个项目有价值
-This project is not trying to be a heavy production crawler. The goal is to build a stable, explainable, and continuously updating financial-tech system that is suitable for GitHub display and interview discussion.
+- 样本是有限来源的**标题**，不是全文或全市场舆情；筛选和分词规则会误判。
+- 历史快照不保证连续，含回填；历史平滑是近 3 个快照，不等同于近 3 个自然日。
+- 新闻日期是采集日期；行情标注实际收盘日期。并列展示用于描述，不代表预测能力、因果或投资建议。
 
-这个项目不是重型生产爬虫，而是一个稳定、可解释、可持续更新的金融科技系统，适合 GitHub 展示，也适合在面试中清晰讲解。
-
-## Status / 状态
-See `docs/STATUS.md` for the latest status and next steps.  
-最新状态见 `docs/STATUS.md`。
-
-## Changelog / 更新记录
-See `CHANGELOG.md` for recent iteration history.  
-近期迭代记录见 `CHANGELOG.md`。
+[项目状态](docs/STATUS.md) · [更新记录](CHANGELOG.md)

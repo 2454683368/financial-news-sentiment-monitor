@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="财经新闻情绪监测项目的八步证据链，从采集和清洗到打分、行情、图表与发布。">
+<title>财经新闻情绪监测｜从标题到日报</title>
+<link rel="stylesheet" href="./assets/pipeline.css">
+</head>
+<body>
+<a class="skip" href="#stages">跳到流程</a>
+<header class="top"><div class="shell bar"><a class="brand" href="./">鲍相宇 <span> / 金融数据项目</span></a><nav aria-label="外部入口"><a href="./daily.html" lang="en">Daily report / English</a><a href="$repo">GitHub ↗</a></nav></div></header>
+<main class="shell">
+<section class="hero" aria-labelledby="title">
+<p class="eyebrow">FINANCIAL NEWS MONITOR <span>数据快照 · $date</span></p>
+<h1 id="title">从财经新闻标题<br>到一份可追溯的日报</h1>
+<p class="lede">逐步查看标题从哪里来、为什么被过滤、情绪分怎么算，以及它和最近可得行情如何对照。每一步都有实际产物和源码。</p>
+<div class="hero-actions"><a class="button" href="#stages">看八步流程 ↓</a><a href="$daily">读完整日报 ↗</a></div>
+<div class="metrics" aria-label="快照概览">$metrics</div>
+</section>
+<nav class="step-nav" aria-label="流程导航">$nav</nav>
+<section id="stages" aria-labelledby="stage-title"><p class="section-kicker">PIPELINE / 01–08</p><h2 id="stage-title">每一步怎么看</h2>
+$stages
+</section>
+<section class="limits" id="limits"><p class="section-kicker">READ WITH CONTEXT</p><h2>这份数据能说明什么？</h2>
+<ul><li>看板只分析标题文本，不能代表全文、全市场舆情或模型准确率。规则可能误删有效标题。</li><li>新闻日期是采集快照日期，来源未必提供原始发布时间；行情以可得收盘日期为准。两者仅描述性对照，不做预测或因果判断。</li><li>归档含历史回填，不保证每日都有样本，也不保证各期来源一致。</li></ul></section>
+</main>
+<footer class="shell foot">鲍相宇 · 公开项目演示 <a href="$repo">查看 GitHub 仓库 ↗</a></footer>
+</body></html>

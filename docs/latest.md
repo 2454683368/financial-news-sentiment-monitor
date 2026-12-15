@@ -6,11 +6,11 @@
 - Daily sentiment index: 0.0579
 - Daily tone: 中性偏平衡
 - Label counts: {'positive': 44, 'negative': 23, 'neutral': 12}
-- HS300 daily return: 0.21%
-- SH Index daily return: 0.1%
+- HS300 latest available change: +0.21% (2026-12-14; prev. 2026-12-11)
+- SH Index latest available change: +0.10% (2026-12-14; prev. 2026-12-11)
 
 ## 2. Sentiment-Market Linkage
-- 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 0.21% / 0.1%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- 新闻采集快照为 2026-12-15，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
 
 ## 3. Topic Distribution
 - 其他: 28
@@ -54,6 +54,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 今日日内信息面整体偏均衡，市场关注点集中在资本市场、国际局势，关键词主要围绕银行监管、AI展开。沪深300/上证分别变动 0.21% / 0.1% ，当前读数更适合用于观察结构性扰动，而非直接做方向判断。
-- EN: Today's information flow is broadly balanced, with attention centered on Capital Markets, Global Geopolitics and keywords led by Bank Regulation, AI. HS300 / SH Index moved 0.21% / 0.1%, so the current reading is better interpreted as a view on structural risk tone rather than a direct directional signal.
-- Linkage: 当日新闻情绪为中性偏平衡，沪深300 / 上证指数涨跌幅分别为 0.21% / 0.1%，更适合解读为情绪偏中性或存在阶段性背离，而不是简单同向验证。当前已具备基础连续样本，可继续观察趋势稳定性。
+- CN: 新闻标题的整体情绪为中性偏平衡，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：资本市场、国际局势、金融监管、宏观政策、科技AI、能源黄金。
+- EN: Headline tone: Balanced / Neutral. Topics and sample headlines explain the reading; the market comparison does not predict direction.
+- Linkage: 新闻采集快照为 2026-12-15，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Financial News Sentiment Monitor</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 40px auto; max-width: 980px; padding: 0 16px; line-height: 1.6; color: #1f2937; background: #f9fafb; }
+    h1, h2 { color: #111827; }
+    .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; margin: 16px 0; background: #fff; }
+    .muted { color: #6b7280; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    img { width: 100%; border-radius: 10px; border: 1px solid #e5e7eb; background: #fff; }
+    .toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px; }
+    .lang-switch { display:flex; gap:8px; }
+    .lang-switch button { border:1px solid #d1d5db; background:#fff; border-radius:8px; padding:6px 12px; cursor:pointer; }
+    .lang-switch button.active { background:#111827; color:#fff; border-color:#111827; }
+    .badge { display:inline-block; padding:6px 10px; border-radius:999px; background:#dbeafe; color:#1d4ed8; font-size:14px; margin-top:8px; }
+    [data-lang] { display:none; }
+    [data-lang].active { display:block; }
+    html:not(.lang-ready) [data-lang="zh"] { display:block; }
+  </style>
+  <script>
+    function setLang(lang) {
+      try { localStorage.setItem('site_lang', lang); } catch { /* language still works */ }
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('[data-lang="' + lang + '"]').forEach(el => el.classList.add('active'));
+      document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
+      document.getElementById('btn-' + lang).classList.add('active');
+      document.documentElement.classList.add('lang-ready');
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    }
+    window.addEventListener('DOMContentLoaded', () => {
+      let lang = 'zh';
+      try { if (localStorage.getItem('site_lang') === 'en') lang = 'en'; } catch { /* use default */ }
+      setLang(lang);
+    });
+  </script>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <h1 data-lang="zh">财经新闻情绪与市场波动监测</h1>
+      <h1 data-lang="en">Financial News Sentiment Monitor</h1>
+      <p class="muted" data-lang="zh">一个轻量、可持续更新的财经新闻情绪与市场联动展示项目。</p>
+      <p class="muted" data-lang="en">A lightweight and continuously updating project for financial news sentiment and market linkage.</p>
+      <div class="badge" data-lang="zh">最近更新：2026-12-15</div>
+      <div class="badge" data-lang="en">Last updated: 2026-12-15</div>
+    </div>
+    <div class="lang-switch">
+      <button id="btn-zh" onclick="setLang('zh')">中文</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-lang="zh">最新快照 · 2026-12-15</h2>
+    <h2 data-lang="en">Latest Snapshot · 2026-12-15</h2>
+    <ul data-lang="zh">
+      <li><strong>当日情绪指数</strong>: 0.0579</li>
+      <li><strong>当日基调</strong>: 中性偏平衡</li>
+      <li><strong>清洗后新闻数</strong>: 79</li>
+      <li><strong>过滤噪声数</strong>: 1</li>
+      <li><strong>沪深 300 最近可得涨跌</strong>: +0.21% (2026-12-14; prev. 2026-12-11)</li>
+      <li><strong>上证指数最近可得涨跌</strong>: +0.10% (2026-12-14; prev. 2026-12-11)</li>
+    </ul>
+    <ul data-lang="en">
+      <li><strong>Daily sentiment index</strong>: 0.0579</li>
+      <li><strong>Daily tone</strong>: Balanced / Neutral</li>
+      <li><strong>Cleaned news count</strong>: 79</li>
+      <li><strong>Dropped noisy items</strong>: 1</li>
+      <li><strong>HS300 latest available change</strong>: +0.21% (2026-12-14; prev. 2026-12-11)</li>
+      <li><strong>SH Index latest available change</strong>: +0.10% (2026-12-14; prev. 2026-12-11)</li>
+    </ul>
+    <p data-lang="zh"><a href="./">八步流程</a> · <a href="./latest.md">查看最新 Markdown 日报</a> · <a href="./STATUS.md">项目状态</a></p>
+    <p data-lang="en"><a href="./">Pipeline walkthrough</a> · <a href="./latest.md">View latest markdown report</a> · <a href="./STATUS.md">Project status</a></p>
+  </div>
+
+  <div class="card">
+    <h2 data-lang="zh">今日结论</h2>
+    <h2 data-lang="en">Today's Take</h2>
+    <p data-lang="zh">新闻标题的整体情绪为中性偏平衡，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：资本市场、国际局势、金融监管、宏观政策、科技AI、能源黄金。</p>
+    <p data-lang="en">Headline tone: Balanced / Neutral. Topics and sample headlines explain the reading; the market comparison does not predict direction.</p>
+    <p class="muted" data-lang="zh">项目定位：用于观察财经新闻情绪与市场联动，不直接作为交易预测信号。</p>
+    <p class="muted" data-lang="en">Project scope: designed for observing news sentiment and market linkage, not as a direct trading signal.</p>
+  </div>
+  <div class="card">
+    <h2 data-lang="zh">情绪-市场联动解释</h2>
+    <h2 data-lang="en">Sentiment-Market Linkage</h2>
+    <p data-lang="zh">新闻采集快照为 2026-12-15，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。</p>
+    <p data-lang="en">Headline snapshot: 2026-12-15. Index moves use the latest two available closes. The dates can differ, and comparison is descriptive only.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-lang="zh">方法说明</h2>
+    <h2 data-lang="en">Methodology</h2>
+    <ul data-lang="zh">
+      <li>从少量相对稳定的公开财经新闻源抓取标题。</li>
+      <li>通过规则过滤、去重、域名排除等方式清洗标题。</li>
+      <li>情绪评分采用 SnowNLP + 财经关键词规则 的混合方案。</li>
+      <li>市场联动不仅看单日情绪，也关注近 3 个快照的滚动读数；快照并不保证连续。</li>
+      <li>随着历史样本积累，多日联动分析会越来越有信息量。</li>
+    </ul>
+    <ul data-lang="en">
+      <li>Headlines are collected from a small set of relatively stable public financial sources.</li>
+      <li>Titles are cleaned with rule-based filtering, deduplication, and domain exclusion.</li>
+      <li>Sentiment uses a hybrid score: SnowNLP + finance-specific keyword rules.</li>
+      <li>Market linkage looks beyond same-day sentiment and also tracks a rolling view over three snapshots, which need not be on consecutive days.</li>
+      <li>Historical linkage becomes more informative as daily samples accumulate.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-lang="zh">流程</h2>
+    <h2 data-lang="en">How It Works</h2>
+    <ol data-lang="zh">
+      <li>抓取当日财经新闻标题</li>
+      <li>清洗去重低质量内容</li>
+      <li>执行混合情绪打分</li>
+      <li>抓取市场指数数据</li>
+      <li>生成图表、报告与 GitHub Pages 页面</li>
+    </ol>
+    <ol data-lang="en">
+      <li>Ingest daily financial headlines</li>
+      <li>Clean and deduplicate low-quality items</li>
+      <li>Run hybrid sentiment scoring</li>
+      <li>Fetch market index data</li>
+      <li>Generate charts, reports, and GitHub Pages output</li>
+    </ol>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 data-lang="zh">主题分布</h2>
+      <h2 data-lang="en">Topic Distribution</h2>
+      <ul data-lang="zh"><li><strong>其他</strong>: 28</li><li><strong>资本市场</strong>: 20</li><li><strong>国际局势</strong>: 15</li><li><strong>金融监管</strong>: 12</li><li><strong>宏观政策</strong>: 11</li><li><strong>科技AI</strong>: 7</li></ul>
+      <ul data-lang="en"><li><strong>Others</strong>: 28</li><li><strong>Capital Markets</strong>: 20</li><li><strong>Global Geopolitics</strong>: 15</li><li><strong>Financial Regulation</strong>: 12</li><li><strong>Macro Policy</strong>: 11</li><li><strong>Tech &amp; AI</strong>: 7</li></ul>
+    </div>
+    <div class="card">
+      <h2 data-lang="zh">关键词信号</h2>
+      <h2 data-lang="en">Keyword Signals</h2>
+      <ul data-lang="zh"><li><strong>银行监管</strong>: 6</li><li><strong>AI</strong>: 6</li><li><strong>中东冲突</strong>: 4</li><li><strong>油价</strong>: 4</li><li><strong>黄金</strong>: 3</li><li><strong>A股</strong>: 2</li></ul>
+      <ul data-lang="en"><li><strong>Bank Regulation</strong>: 6</li><li><strong>AI</strong>: 6</li><li><strong>Middle East Conflict</strong>: 4</li><li><strong>Oil</strong>: 4</li><li><strong>Gold</strong>: 3</li><li><strong>A Shares</strong>: 2</li></ul>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Sentiment Label Distribution</h2><img src="./assets/label_distribution.png" alt="label distribution" /></div>
+    <div class="card"><h2>Topic Distribution Chart</h2><img src="./assets/topic_distribution.png" alt="topic distribution" /></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h2>Sentiment History</h2><img src="./assets/sentiment_history.png" alt="sentiment history" /><p class="muted" data-lang="zh">浅红线为单日情绪，深红线为 3 日滚动情绪；后者更适合观察新闻影响的持续性。</p><p class="muted" data-lang="en">The light red line shows daily sentiment, while the dark red line shows 3-day rolling sentiment, which is more useful for observing persistence in news impact.</p></div>
+    <div class="card"><h2>Sentiment vs HS300 Return History</h2><img src="./assets/sentiment_vs_hs300_history.png" alt="sentiment vs hs300 history" /><p class="muted" data-lang="zh">蓝柱为 HS300 日收益，红线为情绪读数；更适合作为联动观察面板，而非正式统计结论。</p><p class="muted" data-lang="en">Blue bars show daily HS300 returns, while red lines show sentiment readings. At the current stage, this is better interpreted as an observation panel rather than a formal statistical conclusion.</p></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 data-lang="zh">数据来源</h2>
+      <h2 data-lang="en">Data Sources</h2>
+      <ul data-lang="zh"><li>公开财经新闻页面 / RSS 类来源</li><li>规则清洗后的标题样本</li><li>沪深300与上证指数日度数据</li></ul>
+      <ul data-lang="en"><li>Public financial news pages / feed-like sources</li><li>Rule-cleaned headline samples</li><li>Daily HS300 and SH Index data</li></ul>
+    </div>
+    <div class="card">
+      <h2 data-lang="zh">已知局限</h2>
+      <h2 data-lang="en">Known Limitations</h2>
+      <ul data-lang="zh"><li>仍可能存在少量边界噪声</li><li>混合情绪评分仍不是完美分类器</li><li>历史联动样本目前仍较短</li></ul>
+      <ul data-lang="en"><li>Some edge-case noise may still remain</li><li>The hybrid sentiment model is improved but not perfect</li><li>Historical linkage is still early because the sample is short</li></ul>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 data-lang="zh">正面样例</h2>
+      <h2 data-lang="en">Positive Examples</h2>
+      <ul><li>甲骨文上财季云基础设施业务收入增长逾一倍超过预期 股价盘后大涨</li><li>立讯精密获副董事长兼执董王来胜增持205.08万股 每股作价40.92港元</li><li>彤程新材获张宁增持8.34万股 每股作价约36.01港元</li><li>12月15日隔夜要闻：伊朗将组建经济安全委员会以应对封锁 甲骨文财报超预期 谷歌进军消费级AI智能体市场</li><li>普源精电获Morgan Stanley增持36.87万股 每股作价约16.44港元</li></ul>
+    </div>
+    <div class="card">
+      <h2 data-lang="zh">负面样例</h2>
+      <h2 data-lang="en">Negative Examples</h2>
+      <ul><li>通胀分化加剧欧洲各央行政策博弈</li><li>12月15日美股成交额前20：科技股银行股持续承压 Anthropic收涨</li><li>利空突袭！风险资产，大跳水！黄金、白银价格大跌！伊朗革命卫队海军发表最新声明！原油后市如何走？</li><li>12月15日收盘：标普500指数反弹未能持续，科技股与银行股拖累美股</li><li>纽约汇市：美元延续涨势 市场继续押注美联储明年加息</li></ul>
+    </div>
+  </div>
+  <footer class="muted" style="margin:32px 0 16px; font-size:14px;">
+    <div data-lang="zh">仓库：<a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="https://github.com/2454683368/financial-news-sentiment-monitor/blob/main/CHANGELOG.md">更新记录</a> · 本页由 OpenClaw 定时更新</div>
+    <div data-lang="en">Repo: <a href="https://github.com/2454683368/financial-news-sentiment-monitor">financial-news-sentiment-monitor</a> · <a href="https://github.com/2454683368/financial-news-sentiment-monitor/blob/main/CHANGELOG.md">Changelog</a> · This page is updated on schedule by OpenClaw</div>
+  </footer>
+</body>
+</html>

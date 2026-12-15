@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-15 · Pipeline walkthrough
+- Added an eight-stage, source-linked GitHub Pages entry point generated from archived data.
+- Kept the bilingual daily dashboard at `docs/daily.html`, with explicit market close dates.
+- Added offline verification for counts, dates, template escaping, and missing market rows.
+
+
 ## 2026-03-10
 - Added bilingual zh/en toggle to GitHub Pages landing page
 - Fixed cross-day rendering by falling back to the latest available dataset

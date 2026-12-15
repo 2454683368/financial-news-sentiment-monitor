@@ -40,6 +40,7 @@ def main() -> None:
         'update_history.py',
         'build_charts.py',
         'build_report.py',
+        'build_pipeline_view.py',
     ]:
         run(script)
     if args.publish:
