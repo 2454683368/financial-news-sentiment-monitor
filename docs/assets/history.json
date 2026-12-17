@@ -745,5 +745,15 @@
     "news_count": 79,
     "hs300_return": 0.1,
     "sh_index_return": -0.15
+  },
+  {
+    "date": "2026-12-18",
+    "sentiment_index": 0.0218,
+    "positive": 39,
+    "neutral": 10,
+    "negative": 30,
+    "news_count": 79,
+    "hs300_return": -0.07,
+    "sh_index_return": -0.17
   }
 ]
