@@ -1,50 +1,52 @@
-# Daily Financial Sentiment Report - 2026-12-27
+# Daily Financial Sentiment Report - 2026-12-28
 
 ## 1. Daily Sentiment Snapshot
-- Total cleaned news items: 79
-- Dropped noisy items: 1
-- Daily sentiment index: 0.0292
-- Daily tone: 中性偏平衡
-- Label counts: {'negative': 30, 'positive': 37, 'neutral': 12}
+- Total cleaned news items: 80
+- Dropped noisy items: 0
+- Daily sentiment index: 0.0801
+- Daily tone: 偏乐观
+- Label counts: {'negative': 21, 'neutral': 12, 'positive': 47}
 - HS300 latest available change: -0.68% (2026-12-25; prev. 2026-12-24)
 - SH Index latest available change: -0.73% (2026-12-25; prev. 2026-12-24)
 
 ## 2. Sentiment-Market Linkage
-- 新闻采集快照为 2026-12-27，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
+- 新闻采集快照为 2026-12-28，情绪为偏乐观。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
 
 ## 3. Topic Distribution
-- 其他: 52
-- 科技AI: 16
-- 资本市场: 6
-- 国际局势: 5
-- 宏观政策: 3
-- 能源黄金: 2
+- 其他: 28
+- 资本市场: 25
+- 国际局势: 11
+- 科技AI: 9
+- 金融监管: 6
+- 能源黄金: 5
 
 ## 4. Keyword Signals
-- AI: 14
+- A股: 9
+- AI: 5
+- 黄金: 3
+- 港股: 2
 - 油价: 1
 - 中东冲突: 1
-- 银行监管: 1
-- A股: 1
+- 人民币汇率: 1
 
 ## 5. Positive Headline Examples
-- 华金策略邓利军：短期市场担忧的因素可能逐步改善
-- 工信部部署2027年重点工作：AI+被点名三次，光伏、锂电池产能要调控，增强新型工业化吸纳就业能力
-- 美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁
-- “女股神”木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间
-- 杨德龙：浅谈AI科技发展与估值泡沫的辩证关系
+- 年末分红回购增持齐发力 A股上市公司真金白银回馈投资者
+- A股年末迎来分红潮 全年规模突破2.5万亿元
+- AI攻击席卷全球！韩国海关86万旅客信息外泄 多股获融资净买入(名单)
+- 美债收益率或已处峰值，2027年AI资本开支若放缓将间接利好黄金
+- 操盘必读：影响股市利好或利空消息_2026年12月28日_财经新闻
 
 ## 6. Negative Headline Examples
-- 国际油价暗盘急跌，WTI原油暗盘跌破81美元
-- 梁飞：AIGC文字版权治理——以集体管理破解“逐一授权”失灵
-- 博主AI生成万字长文，详细描述某公司高管“3.2亿犯罪细节”，法院查明内容不实，博主被判赔偿1万元
-- 存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险
-- 贝鲁特机场道路冲突持续 黎军方警告将军事干预
+- 美联储加息或止于明年3月 ，人民币汇率有望“稳中有升”
+- 晶合集成于12月25日斥资约2427.27万元回购100万股A股
+- 罗博特科于12月25日斥资约1198.25万元回购6.27万股A股
+- 均胜电子于12月25日斥资约993.05万元回购50.96万股A股
+- 胜宏科技于12月25日斥资约1499.57万元回购约13.58万股A股
 
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 84
+- History length: 85
 
 ## 8. Visual Assets
 - label_distribution.png
@@ -53,6 +55,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 新闻标题的整体情绪为中性偏平衡，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：科技AI、资本市场、国际局势、宏观政策、能源黄金、金融监管。
-- EN: Headline tone: Balanced / Neutral. Topics and sample headlines explain the reading; the market comparison does not predict direction.
-- Linkage: 新闻采集快照为 2026-12-27，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
+- CN: 新闻标题的整体情绪为偏乐观，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：资本市场、国际局势、科技AI、金融监管、能源黄金、宏观政策。
+- EN: Headline tone: Optimistic. Topics and sample headlines explain the reading; the market comparison does not predict direction.
+- Linkage: 新闻采集快照为 2026-12-28，情绪为偏乐观。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
