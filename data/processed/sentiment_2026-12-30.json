@@ -1,0 +1,812 @@
+{
+  "generated_at": "2026-12-30T07:57:56.688524",
+  "count": 80,
+  "daily_sentiment_index": -0.0174,
+  "label_counts": {
+    "negative": 31,
+    "positive": 39,
+    "neutral": 10
+  },
+  "items": [
+    {
+      "title": "也门胡塞武装袭击沙特多处能源设施，要求红海沿岸港口人员疏散",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiws0852022.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0028,
+      "rule_score": -2.4,
+      "hybrid_score": -0.6789,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "和铂医药-B授出合共107.4万份购股权及35.8万股奖励股份",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwq5225630.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9272,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1709,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "海致科技集团于12月29日斥资约84.44万港元回购4万股",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwn9377241.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0331,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1868,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "中国金茂：西安聚茂与其股东各方重庆鼎茂、西安奇岳及嘉兴瑧茂共同订立框架协议",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwu1430399.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0204,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1918,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "三叶草生物-B附属终止与GenHunter订立的许可协议",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwq5222822.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9362,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1745,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特斯拉车门把手调查范围扩大 涵盖2013年以来在美销售的大部分车辆",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwn9375631.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9512,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1805,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "豪特科技于2026年12月30日至2027年1月7日招股 拟全球发售1235.26万股",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggipo%2F2026-12-30%2Fdoc-inkfwiws0848350.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0008,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1997,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "久久王附属拟1.03亿元出售若干厂房物业",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwu1428514.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2079,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1168,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "中海物业附属拟950万元出售海口海越物业管理有限公司60%股权",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwu1426982.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1417,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1433,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "担心AI取代人类，达利欧发文警告：人工智能就像新“物种”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwn9372547.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9625,
+      "rule_score": 0.0,
+      "hybrid_score": 0.185,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "雅生活服务：英高财务顾问有限公司获委任为独立财务顾问",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwq5219624.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9798,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1919,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "雅迪控股预期年度纯利14亿元至16亿元",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwiwq5218983.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1281,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1488,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美媒称特朗普正考虑未来几周内恢复对伊朗大规模军事行动",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwiwq5218083.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9998,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1999,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国袭击古巴后 鲁比奥据悉与卡斯特罗家族成员通话",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwn9365199.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9945,
+      "rule_score": -2.4,
+      "hybrid_score": -0.2822,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "财经早报丨四季度以来宽基ETF累计净流入突破万亿 创业板做市商制度落地丨2026年12月30日",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fy%2F2026-12-30%2Fdoc-inkfwiws0851303.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9794,
+      "rule_score": 1.4,
+      "hybrid_score": 0.4718,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国通胀明年会降温吗？华尔街与消费者分歧创近四年之最",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fbond%2F2026-12-30%2Fdoc-inkfwiwn9364576.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9926,
+      "rule_score": -2.4,
+      "hybrid_score": -0.283,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美国法官称售卖特朗普帖文访问权限可能违法",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwn9363814.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8792,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1517,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国边疆航空一架客机收到炸弹威胁后紧急疏散乘客",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwu1416013.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0913,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1635,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美纽约机场边疆航空客机因炸弹威胁疏散",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwn9360477.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9609,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1844,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美财长贝森特感谢桥水创始人达里奥夫妇向“特朗普账户”捐款",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwq5206774.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9977,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1991,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美法官裁定特朗普社交平台“付费抢先看帖”服务可能违宪",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwiwu1412874.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9641,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1856,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "桥水基金创始人达里奥夫妇向“特朗普账户”捐赠近6000万美元 资助康涅狄格州儿童",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1542683.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9978,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1991,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "操盘必读：影响股市利好或利空消息_2026年12月30日_财经新闻",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fcpbd%2F2026-12-30%2Fdoc-inkfwiws0833704.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8923,
+      "rule_score": 1.0,
+      "hybrid_score": 0.3569,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "股海导航_2026年12月30日_沪深股市公告与交易提示",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fs%2F2026-12-30%2Fdoc-inkfwcqw1542080.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2342,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1063,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "四大证券报头版头条内容精华摘要_2026年12月30日_财经新闻",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fy%2F2026-12-30%2Fdoc-inkfwcqw1540209.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3126,
+      "rule_score": 0.0,
+      "hybrid_score": -0.075,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "300430，被证监会立案！或触及重大违法强制退市",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2F2026-12-30%2Fdoc-inkfwiwq5210050.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0658,
+      "rule_score": -2.6,
+      "hybrid_score": -0.6937,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "基辅市长称俄罗斯空袭击中基辅多处建筑",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1538669.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7539,
+      "rule_score": -2.4,
+      "hybrid_score": -0.3785,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "韩国11月份工业产出环比增长0.6%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1538204.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5735,
+      "rule_score": 1.4,
+      "hybrid_score": 0.3094,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "消息人士：墨西哥将考虑为古巴官员提供庇护",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1536516.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4986,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0006,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "地缘冲突推高航运费！油轮利润有望翻倍 多股获融资加仓(名单)",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Frelnews%2Fcn%2F2026-12-30%2Fdoc-inkfwcqu0960152.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0167,
+      "rule_score": -2.4,
+      "hybrid_score": -0.6733,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "谢里特国际寻求重启在古巴的业务",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqu0951950.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0693,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1723,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美股三大指数集体收跌，量子计算板块逆势走强",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfwcqu0957449.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9831,
+      "rule_score": 1.0,
+      "hybrid_score": 0.3932,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "陆金所预计全年净亏损最高达30亿美元 拟调整业务结构",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqs5320954.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1059,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1576,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "56%新兴市场主动基金超配A股港股 外资重估中国资产进行时",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqq9476825.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9186,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1674,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "“量产元年”之后，具身智能还要迈过几道关？",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqw1530761.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.051,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1796,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqq9476865.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3245,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0702,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "2026公募基金经理变局：755人进、444人退，名将频动",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqw1530812.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6851,
+      "rule_score": 0.0,
+      "hybrid_score": 0.074,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "科技巨头加码、机器人进实验室 AI制药进入闭环竞速",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqw1530697.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4717,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0113,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "创业板做市制度落地 进入、退出、义务、评价同步明确",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqw1530852.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9529,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1812,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "金价巨震这一年 谁在“悄悄”买黄金？",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqs5324121.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8088,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1235,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "银行岁末揽储改打“耐力赛” 淡化利率比拼，重在留客户",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqq9476834.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8068,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1227,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "300430，被证监会立案",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fwm%2F2026-12-30%2Fdoc-inkfwcqs5324076.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2127,
+      "rule_score": -2.6,
+      "hybrid_score": -0.6349,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "万辰集团信披违规拟罚530万 两年两换董事长港股IPO未见进展",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqw1517580.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2543,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0983,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "三叶草生物终止与GenHunter的许可协议",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqu0932916.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9143,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1657,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "12月30日隔夜要闻：美股收低 油价跌破90美元 金价下挫 两F-16战机机场相撞起火 俄乌31日开始新年停火",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqs5300920.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0,
+      "rule_score": -1.0,
+      "hybrid_score": -0.4,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "英国称美国空袭古巴缺乏正当性依据 呼吁缓和局势",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqs5298321.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9577,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1831,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普去年获悉以色列情报 显示伊朗向古巴交付无人机",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1504889.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8207,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1283,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fforexroll%2F2026-12-30%2Fdoc-inkfwcqq9452798.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9419,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1768,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "明年买新能源车必看！“国补”最高2万元",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfwcqw1504207.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7915,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1166,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "12月30日美股成交额前20：谷歌跌超1% 两款Gemini 4模型代码失窃",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqs5291187.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0425,
+      "rule_score": 0.0,
+      "hybrid_score": -0.183,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门 网安投入或增加",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2026-12-30%2Fdoc-inkfwcqq9445109.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2897,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0841,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美债期权市场涌现大举看涨押注 交易员斥资940万美元押注10年期收益率明年1月下行",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fhkstocknews%2F2026-12-30%2Fdoc-inkfwcqq9452176.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9971,
+      "rule_score": -2.8,
+      "hybrid_score": -0.3611,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "地缘政治风险加剧通胀及财政担忧！全球债市遭遇抛售 10年期美债收益率一度升至5.1%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fhkstock%2Fggscyd%2F2026-12-30%2Fdoc-inkfwcqs5299942.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9005,
+      "rule_score": -4.0,
+      "hybrid_score": -0.6398,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "两架F-16战机在图森国际机场地面相撞后起火",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqu0911293.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0431,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1828,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2026-12-30%2Fdoc-inkfwcqu0911057.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5178,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0071,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "大宗商品综述：油价跌破90美元 伦铝五连跌 金价下挫",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqu0908942.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0063,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1975,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "12月30日外盘头条：美空袭古巴在联合国遭广泛批评 众议院将就AI举行听证会 谷歌称黑客窃取了两款Gemini代码",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqq9425376.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.269,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0924,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "12月30日热门中概股多数下跌 阿里拼多多跌超1% 京东百度跌超2% B站跌超5%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1475863.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4325,
+      "rule_score": -1.6,
+      "hybrid_score": -0.347,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "原油：油价在假期清淡交投中跌破90美元 霍尔木兹海峡局势成焦点",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqu0893789.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1781,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1287,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1471351.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5761,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0304,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "美国空袭古巴在联合国遭广泛批评 特朗普进一步陷入孤立",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqs5262610.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9922,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1969,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国债市：美债收窄跌幅 市场对招标需求疲软反应平淡",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1468701.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9537,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1815,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2026-12-30%2Fdoc-inkfwcqs5273129.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9101,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1641,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普称俄乌将交换1400名战俘 于31日开始新年停火",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvxhw1004997.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0977,
+      "rule_score": -1.0,
+      "hybrid_score": -0.3609,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "FBI正在调查谷歌遭受的网络攻击",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfvxhw0984277.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3067,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0773,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "涉美国大学入学考试作弊 韩国警方逮捕30人",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvxhy1564094.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9197,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1679,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国众议院将举行AI听证会 马斯克、奥尔特曼等五位CEO罕见同时作证",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfwcqw1485199.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9358,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1743,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "Waymo无人出租车获得宾夕法尼亚州运营许可",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2F7x24%2F2026-12-30%2Fdoc-inkfvsyy1097392.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9815,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1926,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfvsyw5468756.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8588,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1435,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "稳就业也是稳内需 别让AI红利“绕开”劳动者",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089762.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.815,
+      "rule_score": 0.0,
+      "hybrid_score": 0.126,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "2027年“两新”政策出炉 实施方式更加精准精细",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsza1670349.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9957,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1983,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "强化考核引领 加大央企回购增持力度",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsza1670360.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1366,
+      "rule_score": 1.4,
+      "hybrid_score": 0.1346,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "简易程序、分步收购、多元支付 制度包容性助力科创板并购交易提质增效",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089770.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9956,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1982,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "39万亿公募的“新征程”：将投资人回报放在核心位置",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyu9616471.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9975,
+      "rule_score": 0.0,
+      "hybrid_score": 0.199,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "港股IPO“大年”：募资逾4100亿港元，重回全球第二",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089739.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6293,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0517,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "2026年A股新股扫描：硬科技底色十足，创新与包容并进",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyw5463633.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9792,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1917,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089697.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5607,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0243,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "创业板做市商制度落地 稳市力量持续壮大",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089647.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9999,
+      "rule_score": 0.0,
+      "hybrid_score": 0.2,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "首批主动ETF开局良好 联接基金和第二批产品正在路上",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-30%2Fdoc-inkfvsyy1089593.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7175,
+      "rule_score": 0.0,
+      "hybrid_score": 0.087,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "欧洲债市：多数国债下跌 呈熊市趋陡走势",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-30%2Fdoc-inkfvsyy1088493.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4108,
+      "rule_score": -1.6,
+      "hybrid_score": -0.3557,
+      "sentiment_label": "negative"
+    }
+  ]
+}
