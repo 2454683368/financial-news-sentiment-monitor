@@ -1,53 +1,51 @@
-# Daily Financial Sentiment Report - 2026-12-30
+# Daily Financial Sentiment Report - 2026-12-31
 
 ## 1. Daily Sentiment Snapshot
-- Total cleaned news items: 80
-- Dropped noisy items: 0
-- Daily sentiment index: -0.0174
+- Total cleaned news items: 78
+- Dropped noisy items: 2
+- Daily sentiment index: 0.0243
 - Daily tone: 中性偏平衡
-- Label counts: {'negative': 31, 'positive': 39, 'neutral': 10}
-- HS300 latest available change: +0.31% (2026-12-29; prev. 2026-12-28)
-- SH Index latest available change: +0.25% (2026-12-29; prev. 2026-12-28)
+- Label counts: {'negative': 21, 'positive': 43, 'neutral': 14}
+- HS300 latest available change: +0.98% (2026-12-30; prev. 2026-12-29)
+- SH Index latest available change: +0.59% (2026-12-30; prev. 2026-12-29)
 
 ## 2. Sentiment-Market Linkage
-- 新闻采集快照为 2026-12-30，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
+- 新闻采集快照为 2026-12-31，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
 
 ## 3. Topic Distribution
-- 其他: 27
-- 资本市场: 23
-- 国际局势: 20
-- 科技AI: 8
+- 其他: 33
+- 资本市场: 20
+- 国际局势: 13
+- 宏观政策: 10
 - 能源黄金: 7
-- 金融监管: 6
+- 金融监管: 7
 
 ## 4. Keyword Signals
-- AI: 7
+- 油价: 5
+- AI: 3
 - 中东冲突: 3
-- 港股: 3
-- 黄金: 3
-- 银行监管: 3
-- 油价: 3
-- A股: 2
-- 货币政策: 1
+- 港股: 2
+- 人民币汇率: 1
+- 黄金: 1
 
 ## 5. Positive Headline Examples
-- 美股三大指数集体收跌，量子计算板块逆势走强
-- 操盘必读：影响股市利好或利空消息_2026年12月30日_财经新闻
-- 2026年A股新股扫描：硬科技底色十足，创新与包容并进
-- 担心AI取代人类，达利欧发文警告：人工智能就像新“物种”
-- 美国债市：美债收窄跌幅 市场对招标需求疲软反应平淡
+- 微软AI负责人预测2027年可能发生重大失控事件，医疗领域也将迎来突破性进展
+- 三一重工获JPMorgan Chase & Co.增持约143.21万股 每股作价约15.60港元
+- 操盘必读：影响股市利好或利空消息_2026年12月31日_财经新闻
+- 坦博尔获China International Capital Corporation Limited增持34.70万股 每股作价约10.91港元
+- 长风药业获Barclays PLC增持344.92万股 每股作价约3.75港元
 
 ## 6. Negative Headline Examples
-- 也门胡塞武装袭击沙特多处能源设施，要求红海沿岸港口人员疏散
-- 地缘冲突推高航运费！油轮利润有望翻倍 多股获融资加仓(名单)
-- 地缘政治风险加剧通胀及财政担忧！全球债市遭遇抛售 10年期美债收益率一度升至5.1%
-- 12月30日隔夜要闻：美股收低 油价跌破90美元 金价下挫 两F-16战机机场相撞起火 俄乌31日开始新年停火
-- 美债期权市场涌现大举看涨押注 交易员斥资940万美元押注10年期收益率明年1月下行
+- 燃料价格飙升，韩国2026年通胀率升至三年最高
+- 韩国通胀升温 考验已加息三次的央行
+- 韩国2026年同比通胀率上升
+- 美国股市：主要股指在清淡交投中收跌 美联储会议纪要支持加息预期
+- 12月31日热门中概股多数下跌，拼多多跌超2%
 
 ## 7. Market Data
 - HS300 latest rows: 10
 - SH Index latest rows: 10
-- History length: 87
+- History length: 88
 
 ## 8. Visual Assets
 - label_distribution.png
@@ -56,6 +54,6 @@
 - sentiment_vs_hs300_history.png
 
 ## 9. Brief Comment
-- CN: 新闻标题的整体情绪为中性偏平衡，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：资本市场、国际局势、科技AI、能源黄金、金融监管、宏观政策。
+- CN: 新闻标题的整体情绪为中性偏平衡，可从主题与标题样例了解其来源。行情与情绪并列展示，不作方向预测。主要主题：资本市场、国际局势、宏观政策、能源黄金、金融监管、科技AI。
 - EN: Headline tone: Balanced / Neutral. Topics and sample headlines explain the reading; the market comparison does not predict direction.
-- Linkage: 新闻采集快照为 2026-12-30，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
+- Linkage: 新闻采集快照为 2026-12-31，情绪为中性偏平衡。指数涨跌取最近两个可得收盘日，日期见上方，仅作描述性对照。
