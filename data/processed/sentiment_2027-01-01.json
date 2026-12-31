@@ -1,0 +1,782 @@
+{
+  "generated_at": "2027-01-01T07:57:32.824570",
+  "count": 77,
+  "daily_sentiment_index": -0.002,
+  "label_counts": {
+    "positive": 45,
+    "negative": 24,
+    "neutral": 8
+  },
+  "items": [
+    {
+      "title": "富士通拟自2027财年起五年向量子计算投资3000亿日元，构建本土技术基础并瞄准2030年后盈利",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawak8517896.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9226,
+      "rule_score": 0.0,
+      "hybrid_score": 0.169,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "古驰母公司开云集团披露2025年销毁15.7万件奢侈品",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawak8510268.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9239,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1696,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "新年献词|金鹰基金董事长姚文强：专业立身笃行致远 在长跑中沉淀力量",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffund%2Fjjrw%2F2027-01-01%2Fdoc-inkhawap9980881.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9361,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1745,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美规划委员会跨年夜投票批准特朗普在华盛顿兴建锦标赛级高尔夫球场",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawap9976145.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9215,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1686,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhawan4353983.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.977,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1908,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国国务院称刚果（金）与卢旺达支持的叛军将停火一个月",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawan4347789.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7128,
+      "rule_score": -1.0,
+      "hybrid_score": -0.1149,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "Meta人工智能负责人向员工致歉：“我不认为人类愚蠢，也不认为人类可以被取代”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawap9973290.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.732,
+      "rule_score": -1.6,
+      "hybrid_score": -0.2272,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "拉加德祝贺欧元流通25周年：欧元区已扩至21国、惠及3.58亿民众",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawan4343565.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8632,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1453,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "全球主要金融市场元旦假期休市安排一览",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawap9968362.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8686,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1474,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国弗吉尼亚州因AI网络攻击威胁宣布进入紧急状态",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawak8494590.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8297,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1319,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "加拿大总理卡尼称美国新关税措施“完全毫无道理”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawas0544770.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4004,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0398,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "加拿大总理卡尼回应美拟将加汽车及核心零部件关税提至35%：若实施将毫不犹豫采取适当行动",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhawan4337023.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9912,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1965,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "新年戏曲晚会在京举行 习近平李强赵乐际王沪宁蔡奇丁薛祥李希韩正出席观看",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fchina%2Fgncj%2F2027-01-01%2Fdoc-inkharuq4467548.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.826,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1304,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "多部法律法规今起施行：整治“心机商标”乱象，新车禁用全隐藏式门把手",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkharus0089953.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8136,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1255,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "3万亿元量化私募的2026：百亿量化私募家数创下76家的历史纪录 超额被两轮反转改写",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fsmjj%2Fsmdt%2F2027-01-01%2Fdoc-inkhawas0544926.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9997,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1999,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "新年献词丨喜看东方那抹红",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkharuu0671455.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2306,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1077,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2027年元旦升国旗仪式即将举行，一起期待！",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhawak8492527.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9824,
+      "rule_score": 0.0,
+      "hybrid_score": 0.193,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "寒潮+大风双预警 部分地区风力可达9级",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkharun8604073.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7567,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1027,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普将对在美新建工厂的车企提供汽车进口关税优惠",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharun8600625.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9486,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1794,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普任命美国环保署署长李·泽尔丁为代理常驻联合国代表",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharus0070997.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6802,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0721,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "新中国人民银行法多方面完善中央银行制度",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkharuu0659615.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9269,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1708,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "加拿大政府建议民众储备应急现金，随后银行迎来创纪录的取现潮",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharuq4442385.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0107,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1957,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美国股市：美股创2015年以来最差年度收官日表现 通胀担忧升温",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharus0067568.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9408,
+      "rule_score": -3.4,
+      "hybrid_score": -0.5037,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "国际油价31日显著上涨",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkharus0072993.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2292,
+      "rule_score": 0.4,
+      "hybrid_score": -0.0283,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "特朗普计划将加拿大汽车及零部件关税提高至35%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharus0054219.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1617,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1353,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "原油：油价年末再度飙升 供应过剩预期面临地缘政治风险的考验",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharuu0626214.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8931,
+      "rule_score": -4.0,
+      "hybrid_score": -0.6427,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "1月1日美股成交额前20：美光收跌2.61% 连续第九个交易日下跌",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharus0044971.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0235,
+      "rule_score": -1.6,
+      "hybrid_score": -0.5106,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "1月1日热门中概股涨跌不一，阿里巴巴涨0.75%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharuu0618557.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8044,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1217,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "1月1日美股收盘：美股以四连跌结束2026年交易，标普500指数全年涨幅收窄至6%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkharun8558820.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0101,
+      "rule_score": 0.0,
+      "hybrid_score": -0.196,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "深圳公积金新增装修提取、单列物业费提取",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Festate%2F2027-01-01%2Fdoc-inkharuu0607503.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.012,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1952,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "1月1日隔夜要闻：美股以四连跌结束2026年交易 油价大涨 国债收益率创新高",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamns4524933.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1697,
+      "rule_score": 1.4,
+      "hybrid_score": 0.1479,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "库什纳：俄乌战俘交换已完成",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamnu0147037.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7851,
+      "rule_score": 0.0,
+      "hybrid_score": 0.114,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国债市：国债随油价飙升而重挫 2年期收益率创2024年以来新高",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamnq8658646.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9455,
+      "rule_score": -5.2,
+      "hybrid_score": -0.8618,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "1月1日外盘头条：特朗普称尚未决定是否打击伊朗 原油价格大幅上涨 美国首次申请失业救济人数接近历史低位",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamnq8655458.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0602,
+      "rule_score": 0.4,
+      "hybrid_score": -0.0959,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美国联邦航空管理局达成协议，拟入股人工智能技术承包商",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamnw0704032.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1283,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1487,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "iPhone遭恶意攻击！苹果回应→",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fwm%2F2027-01-01%2Fdoc-inkhamns4495643.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.974,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1896,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国国债在月末延续跌势 期货成交量巨大",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamns4492501.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9799,
+      "rule_score": 0.0,
+      "hybrid_score": 0.192,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamnu0113351.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3505,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0598,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamns4485267.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9716,
+      "rule_score": -1.6,
+      "hybrid_score": -0.1313,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "纽约汇市：彭博美元指数升至2025年3月以来最高 日元逼近163关口",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhamns4479385.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9007,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1603,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "油价年末再起波澜 供应过剩预期面临地缘风险考验",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafew0232606.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9617,
+      "rule_score": -1.6,
+      "hybrid_score": -0.1353,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "特朗普：尚未就对伊朗发动新打击“做出决定”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafew0224320.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9847,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1939,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "房地美：美国30年期抵押贷款利率升至7.25%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafew0219544.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7516,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1006,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国大豆出口激增 芝加哥大豆期货料创六年来最大年度涨幅",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafeu4584294.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8892,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1557,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "埃克森美孚德州柴油项目预计于2031年竣工",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafey0780070.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9703,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1881,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafew0196312.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9784,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1914,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "区域银行ETF跌至2025年11月以来最低水平",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafes8716074.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.005,
+      "rule_score": 0.0,
+      "hybrid_score": -0.198,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "哈塞特称，特朗普仍相信沃什能在美联储 “管住这群猫”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafeu4562152.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9918,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1967,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美联储在年末前通过回购工具注入205亿美元",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafey0766939.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8247,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1299,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "下一波聚变能初创公司承诺：更便宜、更快实现",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafeu4559539.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8658,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1463,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "AI与量子恐惧如何在2026年击垮比特币",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafeu4558287.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9342,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1737,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "华尔街预计标普500在2027年上涨，但对上涨空间存在明显分歧",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafes8709456.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.247,
+      "rule_score": 1.0,
+      "hybrid_score": 0.0988,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "Anthropic创下1999年以来美国大型IPO的最佳开局",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafey0761530.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9868,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1947,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国圣诞节当周首次申请失业救济人数18.8万人 仍接近历史低位",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafey0760793.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9228,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1691,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "通胀担忧升温 美国2年期国债收益率升至2024年以来最高水平",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafew0176497.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5916,
+      "rule_score": -3.4,
+      "hybrid_score": -0.6434,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "华尔街迎来2022年以来最弱年度，AI焦虑与加息削弱风险偏好",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhafey0751831.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.515,
+      "rule_score": -4.0,
+      "hybrid_score": -0.794,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美光科技股价连续第9个交易日下跌",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkfzyxa0880508.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9323,
+      "rule_score": -1.6,
+      "hybrid_score": -0.1471,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "伊朗风险升温，原油借势铜价涨势飙升",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkfzyww4667401.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4183,
+      "rule_score": -4.0,
+      "hybrid_score": -0.8327,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "投资者称，美元在2027年可能再次让看空者踏空",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-31%2Fdoc-inkfzyxa0873570.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7574,
+      "rule_score": 0.0,
+      "hybrid_score": 0.103,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "欧洲股市以连续第四年上涨收官2026",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-31%2Fdoc-inkfzyww4665688.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3703,
+      "rule_score": 1.0,
+      "hybrid_score": 0.1481,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "哈塞特：特朗普相信沃什能“管好”美联储内部",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-31%2Fdoc-inkfzyxa0870404.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9934,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1974,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "50亿以上主动权益基金近3年跌幅榜：景顺长城鼎益A跌40.74%，易方达蓝筹精选A跌18.97%（名单）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fmarketresearch%2F2026-12-31%2Fdoc-inkfzyww4663786.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5176,
+      "rule_score": 0.0,
+      "hybrid_score": 0.007,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "50亿以上主动权益基金2026跌幅榜：永赢高端装备智选A跌43.84%，东吴移动互联A跌39.15%（名单）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fmarketresearch%2F2026-12-31%2Fdoc-inkfzywu8815884.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.241,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1036,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "50亿以上主动权益基金近3年涨幅榜：工银新兴制造A涨216.67%，嘉实科技创新A涨195.14%（名单）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fmarketresearch%2F2026-12-31%2Fdoc-inkfzyxa0868990.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9969,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1988,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "50亿以上主动权益基金2026涨幅榜：易方达供给改革A涨96.93%第一，嘉实科技创新A涨幅62.81%第二（名单）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fmarketresearch%2F2026-12-31%2Fdoc-inkfzywu8814202.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.905,
+      "rule_score": 0.0,
+      "hybrid_score": 0.162,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "2家A股公司，宣布重大资产重组",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-31%2Fdoc-inkfzyww4657418.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2716,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0914,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "OEXN:黄金展望取决于紧缩经济反馈",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzyxa0858166.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6849,
+      "rule_score": 0.0,
+      "hybrid_score": 0.074,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "金祥国际:白银尾盘关口考验修复层次",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzywu8801530.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8719,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1487,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "Palantir股价创历史新高，其最大五角大楼合同收入激增",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-31%2Fdoc-inkfzywu8800959.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9957,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1983,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "高汇平台:黄金美元阻力判断仍需确认",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzyww4648007.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8717,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1487,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "WeTrade:欧洲天然气回落仍存储气缺口",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzyww4647454.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1558,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1377,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "Moneta Markets外汇:白银修复弹性仍受工业需求牵制",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzyww4646720.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9773,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1909,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "苹果在2027年的AI战略：需要做什么，而不只是说什么",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2026-12-31%2Fdoc-inkfzywu8799510.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9533,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1813,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "Mhmarkets迈汇:黄金假日波动需结合成交变化",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzyxa0852873.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1451,
+      "rule_score": -1.0,
+      "hybrid_score": -0.3419,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "Mega安汇:白银跌破早盘枢轴修复受限",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Froll%2F2026-12-31%2Fdoc-inkfzywu8798030.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4998,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0001,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "“国家队”出手1300亿稳市，背后有新信号",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fwm%2F2026-12-31%2Fdoc-inkfzywy0281341.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9188,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1675,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "M4Markets:黄金相对比特币强弱须分开衡量",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fblockchain%2Fqklhz%2F2026-12-31%2Fdoc-inkfzyww4644624.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5205,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0082,
+      "sentiment_label": "neutral"
+    }
+  ]
+}
