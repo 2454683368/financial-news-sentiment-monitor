@@ -1,0 +1,792 @@
+{
+  "generated_at": "2027-01-02T07:57:43.485228",
+  "count": 78,
+  "daily_sentiment_index": -0.0143,
+  "label_counts": {
+    "negative": 33,
+    "positive": 31,
+    "neutral": 14
+  },
+  "items": [
+    {
+      "title": "伊朗称美以袭击招致毁灭性回应",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2F2027-01-02%2Fdoc-inkheyzp9403975.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9206,
+      "rule_score": -2.4,
+      "hybrid_score": -0.3118,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美国和以色列再度空袭伊朗 中东局势升级威胁全球经济",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fworld%2F2027-01-02%2Fdoc-inkheyzr9980613.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.897,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1588,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "冲突进一步重大升级！特朗普下令发动袭击，伊朗发射导弹回应，以色列全境拉响警报",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fworld%2F2027-01-02%2Fdoc-inkheyzr9978373.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8487,
+      "rule_score": -4.0,
+      "hybrid_score": -0.6605,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2026年A股分红融资画像：分红回购连续2年超2.7万亿元 ，1.16万亿元股权融资更“硬”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fzqgd%2F2027-01-02%2Fdoc-inkheyzr9977397.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.94,
+      "rule_score": 1.0,
+      "hybrid_score": 0.376,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普发表声明证实对伊朗发动新一轮打击",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzn3765910.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9564,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1826,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "刚刚，美伊战事升级！国际油价大幅飙升",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2F2027-01-02%2Fdoc-inkheyzn3769189.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6708,
+      "rule_score": -4.8,
+      "hybrid_score": -0.8917,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2026年ETF大变局！宽基“失血”，债券、行业主题ETF成增量主力",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2F2027-01-02%2Fdoc-inkheyzp9394591.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5717,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0287,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "突发！原油暗盘，直线拉升！特朗普下令，对伊朗发动新一轮大规模空袭，伊朗多地传出爆炸声",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fworld%2F2027-01-02%2Fdoc-inkheyzn3762888.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7806,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1122,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "退市、转债兑付悬顶，闻泰这一局，该如何避免让小股民沦为“炮灰”？",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2F2027-01-02%2Fdoc-inkheyzp9382367.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0012,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1995,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "报道：美国和以色列对伊朗发动大规模打击",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzp9373544.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9306,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1722,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "报道：特朗普下令对伊朗发动新一轮打击，战事持续10个月后再度升级",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzt5007158.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9476,
+      "rule_score": -2.4,
+      "hybrid_score": -0.301,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "报道称特朗普正考虑对伊朗和古巴发动更多打击",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzr9946930.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9844,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1938,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "英国海军称一艘油轮在霍尔木兹海峡遭不明抛射物击中",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzr9945588.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9454,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1781,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "报道：特朗普预计将授权对伊朗发动新一轮打击",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzn3737440.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.741,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0964,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "英国政府撤离外交人员，首相伯纳姆紧急召开伊朗局势会议",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheyzr9936016.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6367,
+      "rule_score": -1.6,
+      "hybrid_score": -0.2653,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "报道：美国准备对古巴发动可能的第二轮打击，重申全面要求",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheutu0054564.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.76,
+      "rule_score": 0.0,
+      "hybrid_score": 0.104,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "特朗普在美国元旦伊朗问题会议前与以色列总理艾森科特通话",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheqmx5144409.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9818,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1927,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "古巴承认在遭美国轰炸的设施内制造“防御性”无人机",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkheqmx5141798.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3798,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0481,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "特朗普提高汽车关税，卡尼面临新的贸易困境",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkhekcy0198319.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9988,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1995,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "AI网络攻击席卷美国政府系统！已有五州宣布进入紧急状态",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Ft%2F2027-01-02%2Fdoc-inkhekcy0197782.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8241,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1297,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "美国情报机构负责人警告古巴无人机能力不断增强",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-02%2Fdoc-inkhekcz5243025.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9402,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1761,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "米其林遭遇网络安全事件 部分信息系统受到影响",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhecwc5335890.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0964,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1614,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "美国纽约州通过AI法案 要求发现重大安全事件后72小时内上报",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhecvx9699914.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3923,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0431,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "分析：黄仁勋风波或引发对特朗普的第三次弹劾",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhecvw4072012.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9956,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1982,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecvw4066056.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5101,
+      "rule_score": 0.0,
+      "hybrid_score": 0.004,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "突然上调！中东地区持续冲突是主因",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecwa0262810.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9202,
+      "rule_score": -2.4,
+      "hybrid_score": -0.3119,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "“千亿级”基金公司两高管同日变更，他或出任另一基金总经理",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecwa0265523.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5861,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0344,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhecvx9667465.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9396,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1758,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "多架美军加油机被曝降落以色列，特朗普：无可奉告",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecvx9669908.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8772,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1509,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "存储涨价潮急刹车：DDR5合约价跌近10%，NAND两个月累计跌超20%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhecwa0230675.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0097,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1961,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "国内品牌金饰克价集体上调！2027年，金价还能重回巅峰吗？",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhecwc5285221.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9981,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1992,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "几千块的Token，撬走1800万",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecwa0226361.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3399,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0641,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "网传尚界合作模式调整，客服回应：“尚界退出鸿蒙智行”消息并不属实",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxqf5386660.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0004,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1998,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxpz9744838.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6386,
+      "rule_score": 1.4,
+      "hybrid_score": 0.3355,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcxpy4118673.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9957,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1983,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "马斯克称 SpaceX 不会限制其新 Grok 模型用于竞争对手的 AI 研究",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcxpz9744375.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9057,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1623,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "海底捞正式上线婚宴预订服务",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxqe0323734.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9243,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1697,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhcxqf5376159.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0425,
+      "rule_score": 0.0,
+      "hybrid_score": -0.183,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2027年美元可能迎来大行情？美联储两次加息预期，正在改变全球市场的定价逻辑",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Fforex%2Fhbfx%2F2027-01-01%2Fdoc-inkhcxpy4113224.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7774,
+      "rule_score": -2.4,
+      "hybrid_score": -0.369,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "上海市市长朱忠明发表2027年元旦献词",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxqf5372760.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4435,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0226,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "“血饮”涉诈风波背后：一套针对老股民的“杀猪盘”剧本",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxqe0315791.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9909,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1963,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "3家商业航天企业IPO，同日恢复审核！盈利预期齐指2029年",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxqf5360199.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.009,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1964,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "掉进焦虑的泥潭怎么办？张朝阳：用价值观当绳子拽着爬出来",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxpz9723779.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0564,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1774,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "伊朗否认向古巴提供无人机和进攻性武器",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkhcxpz9720024.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6877,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0751,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "道达尔能源加码印度可再生能源市场，与阿达尼扩大投资合作至2031年",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcxqf5354169.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2177,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1129,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkhcxpz9721235.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9975,
+      "rule_score": 0.0,
+      "hybrid_score": 0.199,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "追觅重启：核心供应商背水一战，暂时不付钱“也愿意继续干”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcxpy4079604.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0218,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1913,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcthi5458106.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2765,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0894,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "泽连斯基新年致辞：有时会因遭到“背叛”和“不公平”对待而感到痛苦，乌克兰依然在“寻找通往和平的道路”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2027-01-01%2Fdoc-inkhcthh0407007.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9893,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1957,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "万里挑一的惦念｜章子怡携手小仙炖，献上新春健康礼",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fenterprise%2F2026-12-31%2Fdoc-inkfzqhy8916193.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9777,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1911,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "以太坊研究员预警：5亿美元加密隐私池面临密码学攻击风险",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhctha4188659.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.991,
+      "rule_score": -1.6,
+      "hybrid_score": -0.1236,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2027年，光伏不再打价格战，而是“资格战”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhcthc9816368.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5854,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0342,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "数十年最强厄尔尼诺或将推高2027年航运与食品价格",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcthh0368491.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.8499,
+      "rule_score": 0.0,
+      "hybrid_score": 0.14,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "广发证券刘晨明：“大人，时代变了”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhecwa0286164.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.97,
+      "rule_score": 0.0,
+      "hybrid_score": 0.188,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "北京、上海2026年二手房成交规模均创近五年新高",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhcthc9787423.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1229,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1508,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "易方达杨宗昌拿下双料冠军，化学学科出身，如何练成冠军体？",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcthh0368274.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9914,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1966,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "张朝阳跨年演讲谈焦虑：大脑可塑性是把双刃剑 不给恐惧充值就会消失",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Ft%2F2027-01-01%2Fdoc-inkhcthc9779307.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9245,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1698,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "292.16亿元！于东来公布胖东来2026年经营数据",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fwm%2F2027-01-01%2Fdoc-inkhcthh0359961.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1812,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1275,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "马斯克转发分析并配文“完全正确”，认同Grok 5并非由Anthropic的Claude蒸馏而来",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fbxjj%2F2027-01-01%2Fdoc-inkhcthh0346824.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.7936,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1175,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcthh0347368.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.9991,
+      "rule_score": 0.0,
+      "hybrid_score": 0.1996,
+      "sentiment_label": "positive"
+    },
+    {
+      "title": "后厨黑屏、订单失联，达美乐系统跨年夜“崩”了，员工加班救场“累到腿都抬不起来”",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Froll%2F2027-01-01%2Fdoc-inkhcthc9762911.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.0163,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1935,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "印巴交换囚犯与核设施清单",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fworld%2F2027-01-01%2Fdoc-inkhcnym5524719.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.652,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0608,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "欧洲天然气12月均价环比下降19%",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcthi5397862.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.5205,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0082,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2027-01-01%2Fdoc-inkhcnym5518439.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.4248,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0301,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "氟代碳酸乙烯酯商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522312.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.3078,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0769,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "4-氟苯胺商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522384.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2593,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0963,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "己二胺商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnyk0467382.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2912,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0835,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2-氟苯胺商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnye4260655.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2593,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0963,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "甲基丙烯酸丁酯商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnye4260671.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2593,
+      "rule_score": 0.0,
+      "hybrid_score": -0.0963,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2-甲基丁醇商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522337.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1273,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1491,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "对二氟苯商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnyf9886755.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1776,
+      "rule_score": 0.0,
+      "hybrid_score": -0.129,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "对氯苯甲腈商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522402.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.6658,
+      "rule_score": 0.0,
+      "hybrid_score": 0.0663,
+      "sentiment_label": "neutral"
+    },
+    {
+      "title": "二价酸酯（DBE）商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnye4260686.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1561,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1376,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "异丁胺商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnye4260719.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2307,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1077,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2,3-二氯苯胺商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522418.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.2498,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1001,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "2-氟-4-氯硝基苯商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522335.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1242,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1503,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "邻氨基苯乙醚商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnye4260699.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.28,
+      "rule_score": 0.0,
+      "hybrid_score": -0.088,
+      "sentiment_label": "negative"
+    },
+    {
+      "title": "3-甲基丁醇商品报价动态（2027-01-01）",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Fnyzx%2F2027-01-01%2Fdoc-inkhcnym5522302.shtml",
+      "source": "sina_finance",
+      "published_at": null,
+      "model_score": 0.1273,
+      "rule_score": 0.0,
+      "hybrid_score": -0.1491,
+      "sentiment_label": "negative"
+    }
+  ]
+}
